@@ -1,9 +1,9 @@
 Nyx,Levski (Delamar),Nyx,Nyx (Star),14.99,Nyx
-Nyx,Levski (Delamar),Nyx,Nyx I,17.89,Nyx
+Nyx,Levski (Delamar),Nyx,Nyx I,17.85,Nyx
 Nyx,Levski (Delamar),Nyx,Nyx II,22.18,Nyx
 Nyx,Levski (Delamar),Nyx,Nyx III,23.38,Nyx
 Nyx,Levski (Delamar),Nyx,People's Service Station Alpha,36.27,Nyx
-Nyx,Levski (Delamar),Nyx,People's Service Station Delta,36.21,Nyx
+Nyx,Levski (Delamar),Nyx,People's Service Station Delta,17.82,Nyx
 Nyx,Levski (Delamar),Nyx,People's Service Station Lambda,61.94,Nyx
 Nyx,Levski (Delamar),Nyx,People's Service Station Theta,52.11,Nyx
 Nyx,Levski (Delamar),Nyx,Pyro Gateway,32.35,Nyx
@@ -75,7 +75,7 @@ Nyx,Nyx (Star),Nyx,Nyx I,7.50,Nyx
 Nyx,Nyx (Star),Nyx,Nyx II,10.49,Nyx
 Nyx,Nyx (Star),Nyx,Nyx III,38.00,Nyx
 Nyx,Nyx (Star),Nyx,People's Service Station Alpha,47.99,Nyx
-Nyx,Nyx (Star),Nyx,People's Service Station Delta,47.99,Nyx
+Nyx,Nyx (Star),Nyx,People's Service Station Delta,7.49,Nyx
 Nyx,Nyx (Star),Nyx,People's Service Station Lambda,47.99,Nyx
 Nyx,Nyx (Star),Nyx,People's Service Station Theta,48.00,Nyx
 Nyx,Nyx (Star),Nyx,Pyro Gateway,23.99,Nyx
@@ -142,84 +142,84 @@ Nyx,Nyx (Star),Stanton,Nyx Gateway,26.99,Nyx;Stanton
 Nyx,Nyx (Star),Stanton,Pyro Gateway,113.43,Nyx;Stanton
 Nyx,Nyx (Star),Stanton,Stanton (Star),96.54,Nyx;Stanton
 Nyx,Nyx (Star),Stanton,Terra Gateway,146.51,Nyx;Stanton
-Nyx,Nyx I,Nyx,Levski (Delamar),17.89,Nyx
+Nyx,Nyx I,Nyx,Levski (Delamar),17.85,Nyx
 Nyx,Nyx I,Nyx,Nyx (Star),7.50,Nyx
-Nyx,Nyx I,Nyx,Nyx II,16.94,Nyx
-Nyx,Nyx I,Nyx,Nyx III,41.17,Nyx
-Nyx,Nyx I,Nyx,People's Service Station Alpha,53.35,Nyx
-Nyx,Nyx I,Nyx,People's Service Station Delta,45.68,Nyx
-Nyx,Nyx I,Nyx,People's Service Station Lambda,44.17,Nyx
+Nyx,Nyx I,Nyx,Nyx II,16.96,Nyx
+Nyx,Nyx I,Nyx,Nyx III,41.13,Nyx
+Nyx,Nyx I,Nyx,People's Service Station Alpha,53.32,Nyx
+Nyx,Nyx I,Nyx,People's Service Station Delta,0.03,Nyx
+Nyx,Nyx I,Nyx,People's Service Station Lambda,44.22,Nyx
 Nyx,Nyx I,Nyx,People's Service Station Theta,40.51,Nyx
-Nyx,Nyx I,Nyx,Pyro Gateway,30.71,Nyx
-Nyx,Nyx I,Nyx,Stanton Gateway,28.01,Nyx
-Nyx,Nyx I,Pyro,Bloom,78.37,Nyx;Pyro
-Nyx,Nyx I,Pyro,Checkmate,88.42,Nyx;Pyro
-Nyx,Nyx I,Pyro,Dudley & Daughters,58.52,Nyx;Pyro
-Nyx,Nyx I,Pyro,Endgame,118.49,Nyx;Pyro
-Nyx,Nyx I,Pyro,Gaslight,63.57,Nyx;Pyro
-Nyx,Nyx I,Pyro,Megumi Refueling,136.24,Nyx;Stanton;Pyro
-Nyx,Nyx I,Pyro,Monox,80.26,Nyx;Pyro
-Nyx,Nyx I,Pyro,Nyx Gateway,30.71,Nyx;Pyro
-Nyx,Nyx I,Pyro,Patch City,86.78,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR1 L1,74.70,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR1 L2,73.40,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR1 L3,88.68,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR1 L4,74.28,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR1 L5,81.66,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR2 L1,80.41,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR2 L2,80.29,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR2 L3,87.33,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR2 L5,70.70,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR3 L2,78.45,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR3 L4,63.83,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR3 L5,98.94,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR5 L1,62.56,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR5 L3,122.78,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR6 L1,113.81,Nyx;Pyro
-Nyx,Nyx I,Pyro,PYR6 L2,118.32,Nyx;Pyro
-Nyx,Nyx I,Pyro,Pyro (Star),81.14,Nyx;Pyro
-Nyx,Nyx I,Pyro,Pyro I,74.08,Nyx;Pyro
-Nyx,Nyx I,Pyro,Pyro IV,63.05,Nyx;Pyro
-Nyx,Nyx I,Pyro,Pyro V,62.78,Nyx;Pyro
-Nyx,Nyx I,Pyro,Rat's Nest,60.34,Nyx;Pyro
-Nyx,Nyx I,Pyro,Rod's Fuel 'n Supplies,111.31,Nyx;Pyro
-Nyx,Nyx I,Pyro,Stanton Gateway,114.45,Nyx;Stanton;Pyro
-Nyx,Nyx I,Pyro,Starlight Service Station,78.07,Nyx;Pyro
-Nyx,Nyx I,Pyro,Terminus,116.24,Nyx;Pyro
-Nyx,Nyx I,Stanton,ARC-L1 Wide Forest Station,120.39,Nyx;Stanton
-Nyx,Nyx I,Stanton,ARC-L2 Lively Pathway Station,125.69,Nyx;Stanton
-Nyx,Nyx I,Stanton,ARC-L3 Modern Express Station,71.32,Nyx;Stanton
-Nyx,Nyx I,Stanton,ARC-L4 Faint Glen Station,122.80,Nyx;Stanton
-Nyx,Nyx I,Stanton,ARC-L5 Yellow Core Station,103.63,Nyx;Stanton
-Nyx,Nyx I,Stanton,ArcCorp,123.02,Nyx;Stanton
-Nyx,Nyx I,Stanton,CRU L2,81.13,Nyx;Stanton
-Nyx,Nyx I,Stanton,CRU L3,114.26,Nyx;Stanton
-Nyx,Nyx I,Stanton,CRU-L1 Ambitious Dream Station,83.88,Nyx;Stanton
-Nyx,Nyx I,Stanton,CRU-L4 Shallow Fields Station,99.73,Nyx;Stanton
-Nyx,Nyx I,Stanton,CRU-L5 Beautiful Glen Station,83.04,Nyx;Stanton
-Nyx,Nyx I,Stanton,Crusader,82.49,Nyx;Stanton
-Nyx,Nyx I,Stanton,HUR-L1 Green Glade Station,108.08,Nyx;Stanton
-Nyx,Nyx I,Stanton,HUR-L2 Faithful Dream Station,110.46,Nyx;Stanton
-Nyx,Nyx I,Stanton,HUR-L3 Thundering Express Station,86.35,Nyx;Stanton
-Nyx,Nyx I,Stanton,HUR-L4 Melodic Fields Station,100.68,Nyx;Stanton
-Nyx,Nyx I,Stanton,HUR-L5 High Course Station,107.54,Nyx;Stanton
-Nyx,Nyx I,Stanton,Hurston,109.27,Nyx;Stanton
-Nyx,Nyx I,Stanton,MIC-L1 Shallow Frontier Station,113.53,Nyx;Stanton
-Nyx,Nyx I,Stanton,MIC-L2 Long Forest Station,119.00,Nyx;Stanton
-Nyx,Nyx I,Stanton,MIC-L3 Endless Odyssey Station,103.33,Nyx;Stanton
-Nyx,Nyx I,Stanton,MIC-L4 Red Crossroads Station,76.26,Nyx;Stanton
-Nyx,Nyx I,Stanton,MIC-L5 Modern Icarus Station,138.36,Nyx;Stanton
-Nyx,Nyx I,Stanton,MicroTech,116.20,Nyx;Stanton
-Nyx,Nyx I,Stanton,Nyx Gateway,28.01,Nyx;Stanton
-Nyx,Nyx I,Stanton,Pyro Gateway,114.45,Nyx;Stanton
-Nyx,Nyx I,Stanton,Stanton (Star),97.56,Nyx;Stanton
-Nyx,Nyx I,Stanton,Terra Gateway,147.54,Nyx;Stanton
+Nyx,Nyx I,Nyx,Pyro Gateway,30.73,Nyx
+Nyx,Nyx I,Nyx,Stanton Gateway,27.96,Nyx
+Nyx,Nyx I,Pyro,Bloom,78.39,Nyx;Pyro
+Nyx,Nyx I,Pyro,Checkmate,88.44,Nyx;Pyro
+Nyx,Nyx I,Pyro,Dudley & Daughters,58.54,Nyx;Pyro
+Nyx,Nyx I,Pyro,Endgame,118.51,Nyx;Pyro
+Nyx,Nyx I,Pyro,Gaslight,63.59,Nyx;Pyro
+Nyx,Nyx I,Pyro,Megumi Refueling,136.19,Nyx;Stanton;Pyro
+Nyx,Nyx I,Pyro,Monox,80.28,Nyx;Pyro
+Nyx,Nyx I,Pyro,Nyx Gateway,30.73,Nyx;Pyro
+Nyx,Nyx I,Pyro,Patch City,86.80,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR1 L1,74.72,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR1 L2,73.42,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR1 L3,88.70,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR1 L4,74.30,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR1 L5,81.68,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR2 L1,80.43,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR2 L2,80.31,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR2 L3,87.35,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR2 L5,70.72,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR3 L2,78.47,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR3 L4,63.85,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR3 L5,98.96,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR5 L1,62.58,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR5 L3,122.80,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR6 L1,113.83,Nyx;Pyro
+Nyx,Nyx I,Pyro,PYR6 L2,118.34,Nyx;Pyro
+Nyx,Nyx I,Pyro,Pyro (Star),81.16,Nyx;Pyro
+Nyx,Nyx I,Pyro,Pyro I,74.11,Nyx;Pyro
+Nyx,Nyx I,Pyro,Pyro IV,63.07,Nyx;Pyro
+Nyx,Nyx I,Pyro,Pyro V,62.80,Nyx;Pyro
+Nyx,Nyx I,Pyro,Rat's Nest,60.36,Nyx;Pyro
+Nyx,Nyx I,Pyro,Rod's Fuel 'n Supplies,111.33,Nyx;Pyro
+Nyx,Nyx I,Pyro,Stanton Gateway,114.40,Nyx;Stanton;Pyro
+Nyx,Nyx I,Pyro,Starlight Service Station,78.09,Nyx;Pyro
+Nyx,Nyx I,Pyro,Terminus,116.26,Nyx;Pyro
+Nyx,Nyx I,Stanton,ARC-L1 Wide Forest Station,120.34,Nyx;Stanton
+Nyx,Nyx I,Stanton,ARC-L2 Lively Pathway Station,125.64,Nyx;Stanton
+Nyx,Nyx I,Stanton,ARC-L3 Modern Express Station,71.27,Nyx;Stanton
+Nyx,Nyx I,Stanton,ARC-L4 Faint Glen Station,122.75,Nyx;Stanton
+Nyx,Nyx I,Stanton,ARC-L5 Yellow Core Station,103.57,Nyx;Stanton
+Nyx,Nyx I,Stanton,ArcCorp,122.97,Nyx;Stanton
+Nyx,Nyx I,Stanton,CRU L2,81.07,Nyx;Stanton
+Nyx,Nyx I,Stanton,CRU L3,114.21,Nyx;Stanton
+Nyx,Nyx I,Stanton,CRU-L1 Ambitious Dream Station,83.83,Nyx;Stanton
+Nyx,Nyx I,Stanton,CRU-L4 Shallow Fields Station,99.68,Nyx;Stanton
+Nyx,Nyx I,Stanton,CRU-L5 Beautiful Glen Station,82.99,Nyx;Stanton
+Nyx,Nyx I,Stanton,Crusader,82.44,Nyx;Stanton
+Nyx,Nyx I,Stanton,HUR-L1 Green Glade Station,108.03,Nyx;Stanton
+Nyx,Nyx I,Stanton,HUR-L2 Faithful Dream Station,110.41,Nyx;Stanton
+Nyx,Nyx I,Stanton,HUR-L3 Thundering Express Station,86.30,Nyx;Stanton
+Nyx,Nyx I,Stanton,HUR-L4 Melodic Fields Station,100.63,Nyx;Stanton
+Nyx,Nyx I,Stanton,HUR-L5 High Course Station,107.49,Nyx;Stanton
+Nyx,Nyx I,Stanton,Hurston,109.22,Nyx;Stanton
+Nyx,Nyx I,Stanton,MIC-L1 Shallow Frontier Station,113.48,Nyx;Stanton
+Nyx,Nyx I,Stanton,MIC-L2 Long Forest Station,118.95,Nyx;Stanton
+Nyx,Nyx I,Stanton,MIC-L3 Endless Odyssey Station,103.28,Nyx;Stanton
+Nyx,Nyx I,Stanton,MIC-L4 Red Crossroads Station,76.21,Nyx;Stanton
+Nyx,Nyx I,Stanton,MIC-L5 Modern Icarus Station,138.31,Nyx;Stanton
+Nyx,Nyx I,Stanton,MicroTech,116.15,Nyx;Stanton
+Nyx,Nyx I,Stanton,Nyx Gateway,27.96,Nyx;Stanton
+Nyx,Nyx I,Stanton,Pyro Gateway,114.40,Nyx;Stanton
+Nyx,Nyx I,Stanton,Stanton (Star),97.51,Nyx;Stanton
+Nyx,Nyx I,Stanton,Terra Gateway,147.49,Nyx;Stanton
 Nyx,Nyx II,Nyx,Levski (Delamar),22.18,Nyx
 Nyx,Nyx II,Nyx,Nyx (Star),10.49,Nyx
-Nyx,Nyx II,Nyx,Nyx I,16.94,Nyx
+Nyx,Nyx II,Nyx,Nyx I,16.96,Nyx
 Nyx,Nyx II,Nyx,Nyx III,42.74,Nyx
 Nyx,Nyx II,Nyx,People's Service Station Alpha,48.66,Nyx
-Nyx,Nyx II,Nyx,People's Service Station Delta,57.48,Nyx
+Nyx,Nyx II,Nyx,People's Service Station Delta,16.96,Nyx
 Nyx,Nyx II,Nyx,People's Service Station Lambda,48.13,Nyx
 Nyx,Nyx II,Nyx,People's Service Station Theta,56.69,Nyx
 Nyx,Nyx II,Nyx,Pyro Gateway,13.78,Nyx
@@ -288,10 +288,10 @@ Nyx,Nyx II,Stanton,Stanton (Star),104.23,Nyx;Stanton
 Nyx,Nyx II,Stanton,Terra Gateway,154.20,Nyx;Stanton
 Nyx,Nyx III,Nyx,Levski (Delamar),23.38,Nyx
 Nyx,Nyx III,Nyx,Nyx (Star),38.00,Nyx
-Nyx,Nyx III,Nyx,Nyx I,41.17,Nyx
+Nyx,Nyx III,Nyx,Nyx I,41.13,Nyx
 Nyx,Nyx III,Nyx,Nyx II,42.74,Nyx
 Nyx,Nyx III,Nyx,People's Service Station Alpha,19.49,Nyx
-Nyx,Nyx III,Nyx,People's Service Station Delta,32.39,Nyx
+Nyx,Nyx III,Nyx,People's Service Station Delta,41.10,Nyx
 Nyx,Nyx III,Nyx,People's Service Station Lambda,85.31,Nyx
 Nyx,Nyx III,Nyx,People's Service Station Theta,69.60,Nyx
 Nyx,Nyx III,Nyx,Pyro Gateway,48.33,Nyx
@@ -360,10 +360,10 @@ Nyx,Nyx III,Stanton,Stanton (Star),85.20,Nyx;Stanton
 Nyx,Nyx III,Stanton,Terra Gateway,135.18,Nyx;Stanton
 Nyx,People's Service Station Alpha,Nyx,Levski (Delamar),36.27,Nyx
 Nyx,People's Service Station Alpha,Nyx,Nyx (Star),47.99,Nyx
-Nyx,People's Service Station Alpha,Nyx,Nyx I,53.35,Nyx
+Nyx,People's Service Station Alpha,Nyx,Nyx I,53.32,Nyx
 Nyx,People's Service Station Alpha,Nyx,Nyx II,48.66,Nyx
 Nyx,People's Service Station Alpha,Nyx,Nyx III,19.49,Nyx
-Nyx,People's Service Station Alpha,Nyx,People's Service Station Delta,51.50,Nyx
+Nyx,People's Service Station Alpha,Nyx,People's Service Station Delta,53.29,Nyx
 Nyx,People's Service Station Alpha,Nyx,People's Service Station Lambda,95.74,Nyx
 Nyx,People's Service Station Alpha,Nyx,People's Service Station Theta,87.02,Nyx
 Nyx,People's Service Station Alpha,Nyx,Pyro Gateway,48.75,Nyx
@@ -430,85 +430,85 @@ Nyx,People's Service Station Alpha,Stanton,Nyx Gateway,33.54,Nyx;Stanton
 Nyx,People's Service Station Alpha,Stanton,Pyro Gateway,119.98,Nyx;Stanton
 Nyx,People's Service Station Alpha,Stanton,Stanton (Star),103.09,Nyx;Stanton
 Nyx,People's Service Station Alpha,Stanton,Terra Gateway,153.06,Nyx;Stanton
-Nyx,People's Service Station Delta,Nyx,Levski (Delamar),36.21,Nyx
-Nyx,People's Service Station Delta,Nyx,Nyx (Star),47.99,Nyx
-Nyx,People's Service Station Delta,Nyx,Nyx I,45.68,Nyx
-Nyx,People's Service Station Delta,Nyx,Nyx II,57.48,Nyx
-Nyx,People's Service Station Delta,Nyx,Nyx III,32.39,Nyx
-Nyx,People's Service Station Delta,Nyx,People's Service Station Alpha,51.50,Nyx
-Nyx,People's Service Station Delta,Nyx,People's Service Station Lambda,84.42,Nyx
-Nyx,People's Service Station Delta,Nyx,People's Service Station Theta,51.70,Nyx
-Nyx,People's Service Station Delta,Nyx,Pyro Gateway,68.56,Nyx
-Nyx,People's Service Station Delta,Nyx,Stanton Gateway,25.19,Nyx
-Nyx,People's Service Station Delta,Pyro,Bloom,116.22,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Checkmate,126.27,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Dudley & Daughters,96.36,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Endgame,156.33,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Gaslight,101.41,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Megumi Refueling,133.42,Nyx;Stanton;Pyro
-Nyx,People's Service Station Delta,Pyro,Monox,118.10,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Nyx Gateway,68.56,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Patch City,124.63,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR1 L1,112.55,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR1 L2,111.25,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR1 L3,126.52,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR1 L4,112.12,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR1 L5,119.50,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR2 L1,118.25,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR2 L2,118.14,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR2 L3,125.18,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR2 L5,108.54,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR3 L2,116.30,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR3 L4,101.68,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR3 L5,136.79,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR5 L1,100.40,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR5 L3,127.61,Nyx;Stanton;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR6 L1,151.66,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,PYR6 L2,156.16,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Pyro (Star),118.99,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Pyro I,111.93,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Pyro IV,100.90,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Pyro V,100.63,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Rat's Nest,98.18,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Rod's Fuel 'n Supplies,149.15,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Stanton Gateway,111.63,Nyx;Stanton;Pyro
-Nyx,People's Service Station Delta,Pyro,Starlight Service Station,115.92,Nyx;Pyro
-Nyx,People's Service Station Delta,Pyro,Terminus,154.08,Nyx;Pyro
-Nyx,People's Service Station Delta,Stanton,ARC-L1 Wide Forest Station,117.57,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,ARC-L2 Lively Pathway Station,122.86,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,ARC-L3 Modern Express Station,68.50,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,ARC-L4 Faint Glen Station,119.97,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,ARC-L5 Yellow Core Station,100.80,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,ArcCorp,120.20,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,CRU L2,78.30,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,CRU L3,111.44,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,CRU-L1 Ambitious Dream Station,81.06,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,CRU-L4 Shallow Fields Station,96.91,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,CRU-L5 Beautiful Glen Station,80.22,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,Crusader,79.67,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,HUR-L1 Green Glade Station,105.26,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,HUR-L2 Faithful Dream Station,107.63,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,HUR-L3 Thundering Express Station,83.52,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,HUR-L4 Melodic Fields Station,97.86,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,HUR-L5 High Course Station,104.72,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,Hurston,106.45,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,MIC-L1 Shallow Frontier Station,110.70,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,MIC-L2 Long Forest Station,116.18,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,MIC-L3 Endless Odyssey Station,100.51,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,MIC-L4 Red Crossroads Station,73.44,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,MIC-L5 Modern Icarus Station,135.54,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,MicroTech,113.38,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,Nyx Gateway,25.19,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,Pyro Gateway,111.63,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,Stanton (Star),94.74,Nyx;Stanton
-Nyx,People's Service Station Delta,Stanton,Terra Gateway,144.71,Nyx;Stanton
+Nyx,People's Service Station Delta,Nyx,Levski (Delamar),17.82,Nyx
+Nyx,People's Service Station Delta,Nyx,Nyx (Star),7.49,Nyx
+Nyx,People's Service Station Delta,Nyx,Nyx I,0.03,Nyx
+Nyx,People's Service Station Delta,Nyx,Nyx II,16.96,Nyx
+Nyx,People's Service Station Delta,Nyx,Nyx III,41.10,Nyx
+Nyx,People's Service Station Delta,Nyx,People's Service Station Alpha,53.29,Nyx
+Nyx,People's Service Station Delta,Nyx,People's Service Station Lambda,44.25,Nyx
+Nyx,People's Service Station Delta,Nyx,People's Service Station Theta,40.51,Nyx
+Nyx,People's Service Station Delta,Nyx,Pyro Gateway,30.74,Nyx
+Nyx,People's Service Station Delta,Nyx,Stanton Gateway,27.93,Nyx
+Nyx,People's Service Station Delta,Pyro,Bloom,78.40,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Checkmate,88.44,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Dudley & Daughters,58.54,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Endgame,118.51,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Gaslight,63.59,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Megumi Refueling,136.16,Nyx;Stanton;Pyro
+Nyx,People's Service Station Delta,Pyro,Monox,80.28,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Nyx Gateway,30.74,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Patch City,86.81,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR1 L1,74.73,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR1 L2,73.42,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR1 L3,88.70,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR1 L4,74.30,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR1 L5,81.68,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR2 L1,80.43,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR2 L2,80.31,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR2 L3,87.35,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR2 L5,70.72,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR3 L2,78.48,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR3 L4,63.85,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR3 L5,98.96,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR5 L1,62.58,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR5 L3,122.81,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR6 L1,113.83,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,PYR6 L2,118.34,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Pyro (Star),81.17,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Pyro I,74.11,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Pyro IV,63.07,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Pyro V,62.80,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Rat's Nest,60.36,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Rod's Fuel 'n Supplies,111.33,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Stanton Gateway,114.37,Nyx;Stanton;Pyro
+Nyx,People's Service Station Delta,Pyro,Starlight Service Station,78.10,Nyx;Pyro
+Nyx,People's Service Station Delta,Pyro,Terminus,116.26,Nyx;Pyro
+Nyx,People's Service Station Delta,Stanton,ARC-L1 Wide Forest Station,120.31,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,ARC-L2 Lively Pathway Station,125.61,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,ARC-L3 Modern Express Station,71.24,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,ARC-L4 Faint Glen Station,122.72,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,ARC-L5 Yellow Core Station,103.55,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,ArcCorp,122.94,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,CRU L2,81.05,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,CRU L3,114.18,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,CRU-L1 Ambitious Dream Station,83.80,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,CRU-L4 Shallow Fields Station,99.65,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,CRU-L5 Beautiful Glen Station,82.96,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,Crusader,82.41,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,HUR-L1 Green Glade Station,108.00,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,HUR-L2 Faithful Dream Station,110.38,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,HUR-L3 Thundering Express Station,86.27,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,HUR-L4 Melodic Fields Station,100.60,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,HUR-L5 High Course Station,107.46,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,Hurston,109.19,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,MIC-L1 Shallow Frontier Station,113.45,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,MIC-L2 Long Forest Station,118.93,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,MIC-L3 Endless Odyssey Station,103.25,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,MIC-L4 Red Crossroads Station,76.18,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,MIC-L5 Modern Icarus Station,138.28,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,MicroTech,116.12,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,Nyx Gateway,27.93,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,Pyro Gateway,114.37,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,Stanton (Star),97.48,Nyx;Stanton
+Nyx,People's Service Station Delta,Stanton,Terra Gateway,147.46,Nyx;Stanton
 Nyx,People's Service Station Lambda,Nyx,Levski (Delamar),61.94,Nyx
 Nyx,People's Service Station Lambda,Nyx,Nyx (Star),47.99,Nyx
-Nyx,People's Service Station Lambda,Nyx,Nyx I,44.17,Nyx
+Nyx,People's Service Station Lambda,Nyx,Nyx I,44.22,Nyx
 Nyx,People's Service Station Lambda,Nyx,Nyx II,48.13,Nyx
 Nyx,People's Service Station Lambda,Nyx,Nyx III,85.31,Nyx
 Nyx,People's Service Station Lambda,Nyx,People's Service Station Alpha,95.74,Nyx
-Nyx,People's Service Station Lambda,Nyx,People's Service Station Delta,84.42,Nyx
+Nyx,People's Service Station Lambda,Nyx,People's Service Station Delta,44.25,Nyx
 Nyx,People's Service Station Lambda,Nyx,People's Service Station Theta,46.54,Nyx
 Nyx,People's Service Station Lambda,Nyx,Pyro Gateway,55.32,Nyx
 Nyx,People's Service Station Lambda,Nyx,Stanton Gateway,71.87,Nyx
@@ -580,7 +580,7 @@ Nyx,People's Service Station Theta,Nyx,Nyx I,40.51,Nyx
 Nyx,People's Service Station Theta,Nyx,Nyx II,56.69,Nyx
 Nyx,People's Service Station Theta,Nyx,Nyx III,69.60,Nyx
 Nyx,People's Service Station Theta,Nyx,People's Service Station Alpha,87.02,Nyx
-Nyx,People's Service Station Theta,Nyx,People's Service Station Delta,51.70,Nyx
+Nyx,People's Service Station Theta,Nyx,People's Service Station Delta,40.51,Nyx
 Nyx,People's Service Station Theta,Nyx,People's Service Station Lambda,46.54,Nyx
 Nyx,People's Service Station Theta,Nyx,Pyro Gateway,70.16,Nyx
 Nyx,People's Service Station Theta,Nyx,Stanton Gateway,54.02,Nyx
@@ -648,11 +648,11 @@ Nyx,People's Service Station Theta,Stanton,Stanton (Star),123.57,Nyx;Stanton
 Nyx,People's Service Station Theta,Stanton,Terra Gateway,173.54,Nyx;Stanton
 Nyx,Pyro Gateway,Nyx,Levski (Delamar),32.35,Nyx
 Nyx,Pyro Gateway,Nyx,Nyx (Star),23.99,Nyx
-Nyx,Pyro Gateway,Nyx,Nyx I,30.71,Nyx
+Nyx,Pyro Gateway,Nyx,Nyx I,30.73,Nyx
 Nyx,Pyro Gateway,Nyx,Nyx II,13.78,Nyx
 Nyx,Pyro Gateway,Nyx,Nyx III,48.33,Nyx
 Nyx,Pyro Gateway,Nyx,People's Service Station Alpha,48.75,Nyx
-Nyx,Pyro Gateway,Nyx,People's Service Station Delta,68.56,Nyx
+Nyx,Pyro Gateway,Nyx,People's Service Station Delta,30.74,Nyx
 Nyx,Pyro Gateway,Nyx,People's Service Station Lambda,55.32,Nyx
 Nyx,Pyro Gateway,Nyx,People's Service Station Theta,70.16,Nyx
 Nyx,Pyro Gateway,Nyx,Stanton Gateway,44.18,Nyx
@@ -720,11 +720,11 @@ Nyx,Pyro Gateway,Stanton,Stanton (Star),113.73,Nyx;Stanton
 Nyx,Pyro Gateway,Stanton,Terra Gateway,156.37,Nyx;Pyro;Stanton
 Nyx,Stanton Gateway,Nyx,Levski (Delamar),12.50,Nyx
 Nyx,Stanton Gateway,Nyx,Nyx (Star),26.99,Nyx
-Nyx,Stanton Gateway,Nyx,Nyx I,28.01,Nyx
+Nyx,Stanton Gateway,Nyx,Nyx I,27.96,Nyx
 Nyx,Stanton Gateway,Nyx,Nyx II,34.68,Nyx
 Nyx,Stanton Gateway,Nyx,Nyx III,15.65,Nyx
 Nyx,Stanton Gateway,Nyx,People's Service Station Alpha,33.54,Nyx
-Nyx,Stanton Gateway,Nyx,People's Service Station Delta,25.19,Nyx
+Nyx,Stanton Gateway,Nyx,People's Service Station Delta,27.93,Nyx
 Nyx,Stanton Gateway,Nyx,People's Service Station Lambda,71.87,Nyx
 Nyx,Stanton Gateway,Nyx,People's Service Station Theta,54.02,Nyx
 Nyx,Stanton Gateway,Nyx,Pyro Gateway,44.18,Nyx
@@ -792,11 +792,11 @@ Nyx,Stanton Gateway,Stanton,Stanton (Star),69.55,Nyx;Stanton
 Nyx,Stanton Gateway,Stanton,Terra Gateway,119.52,Nyx;Stanton
 Pyro,Bloom,Nyx,Levski (Delamar),80.01,Pyro;Nyx
 Pyro,Bloom,Nyx,Nyx (Star),71.65,Pyro;Nyx
-Pyro,Bloom,Nyx,Nyx I,78.37,Pyro;Nyx
+Pyro,Bloom,Nyx,Nyx I,78.39,Pyro;Nyx
 Pyro,Bloom,Nyx,Nyx II,61.44,Pyro;Nyx
 Pyro,Bloom,Nyx,Nyx III,95.99,Pyro;Nyx
 Pyro,Bloom,Nyx,People's Service Station Alpha,96.41,Pyro;Nyx
-Pyro,Bloom,Nyx,People's Service Station Delta,116.22,Pyro;Nyx
+Pyro,Bloom,Nyx,People's Service Station Delta,78.40,Pyro;Nyx
 Pyro,Bloom,Nyx,People's Service Station Lambda,102.98,Pyro;Nyx
 Pyro,Bloom,Nyx,People's Service Station Theta,117.82,Pyro;Nyx
 Pyro,Bloom,Nyx,Pyro Gateway,47.66,Pyro;Nyx
@@ -864,11 +864,11 @@ Pyro,Bloom,Stanton,Stanton (Star),88.44,Pyro;Stanton
 Pyro,Bloom,Stanton,Terra Gateway,113.09,Pyro;Stanton
 Pyro,Checkmate,Nyx,Levski (Delamar),90.05,Pyro;Nyx
 Pyro,Checkmate,Nyx,Nyx (Star),81.70,Pyro;Nyx
-Pyro,Checkmate,Nyx,Nyx I,88.42,Pyro;Nyx
+Pyro,Checkmate,Nyx,Nyx I,88.44,Pyro;Nyx
 Pyro,Checkmate,Nyx,Nyx II,71.49,Pyro;Nyx
 Pyro,Checkmate,Nyx,Nyx III,106.04,Pyro;Nyx
 Pyro,Checkmate,Nyx,People's Service Station Alpha,106.45,Pyro;Nyx
-Pyro,Checkmate,Nyx,People's Service Station Delta,126.27,Pyro;Nyx
+Pyro,Checkmate,Nyx,People's Service Station Delta,88.44,Pyro;Nyx
 Pyro,Checkmate,Nyx,People's Service Station Lambda,113.02,Pyro;Nyx
 Pyro,Checkmate,Nyx,People's Service Station Theta,127.87,Pyro;Nyx
 Pyro,Checkmate,Nyx,Pyro Gateway,57.71,Pyro;Nyx
@@ -936,11 +936,11 @@ Pyro,Checkmate,Stanton,Stanton (Star),76.10,Pyro;Stanton
 Pyro,Checkmate,Stanton,Terra Gateway,100.75,Pyro;Stanton
 Pyro,Dudley & Daughters,Nyx,Levski (Delamar),60.15,Pyro;Nyx
 Pyro,Dudley & Daughters,Nyx,Nyx (Star),51.79,Pyro;Nyx
-Pyro,Dudley & Daughters,Nyx,Nyx I,58.52,Pyro;Nyx
+Pyro,Dudley & Daughters,Nyx,Nyx I,58.54,Pyro;Nyx
 Pyro,Dudley & Daughters,Nyx,Nyx II,41.58,Pyro;Nyx
 Pyro,Dudley & Daughters,Nyx,Nyx III,76.14,Pyro;Nyx
 Pyro,Dudley & Daughters,Nyx,People's Service Station Alpha,76.55,Pyro;Nyx
-Pyro,Dudley & Daughters,Nyx,People's Service Station Delta,96.36,Pyro;Nyx
+Pyro,Dudley & Daughters,Nyx,People's Service Station Delta,58.54,Pyro;Nyx
 Pyro,Dudley & Daughters,Nyx,People's Service Station Lambda,83.12,Pyro;Nyx
 Pyro,Dudley & Daughters,Nyx,People's Service Station Theta,97.96,Pyro;Nyx
 Pyro,Dudley & Daughters,Nyx,Pyro Gateway,27.80,Pyro;Nyx
@@ -1008,11 +1008,11 @@ Pyro,Dudley & Daughters,Stanton,Stanton (Star),141.53,Pyro;Nyx;Stanton
 Pyro,Dudley & Daughters,Stanton,Terra Gateway,171.48,Pyro;Stanton
 Pyro,Endgame,Nyx,Levski (Delamar),120.12,Pyro;Nyx
 Pyro,Endgame,Nyx,Nyx (Star),111.76,Pyro;Nyx
-Pyro,Endgame,Nyx,Nyx I,118.49,Pyro;Nyx
+Pyro,Endgame,Nyx,Nyx I,118.51,Pyro;Nyx
 Pyro,Endgame,Nyx,Nyx II,101.55,Pyro;Nyx
 Pyro,Endgame,Nyx,Nyx III,136.11,Pyro;Nyx
 Pyro,Endgame,Nyx,People's Service Station Alpha,136.52,Pyro;Nyx
-Pyro,Endgame,Nyx,People's Service Station Delta,156.33,Pyro;Nyx
+Pyro,Endgame,Nyx,People's Service Station Delta,118.51,Pyro;Nyx
 Pyro,Endgame,Nyx,People's Service Station Lambda,143.09,Pyro;Nyx
 Pyro,Endgame,Nyx,People's Service Station Theta,157.93,Pyro;Nyx
 Pyro,Endgame,Nyx,Pyro Gateway,87.77,Pyro;Nyx
@@ -1080,11 +1080,11 @@ Pyro,Endgame,Stanton,Stanton (Star),114.88,Pyro;Stanton
 Pyro,Endgame,Stanton,Terra Gateway,139.53,Pyro;Stanton
 Pyro,Gaslight,Nyx,Levski (Delamar),65.20,Pyro;Nyx
 Pyro,Gaslight,Nyx,Nyx (Star),56.84,Pyro;Nyx
-Pyro,Gaslight,Nyx,Nyx I,63.57,Pyro;Nyx
+Pyro,Gaslight,Nyx,Nyx I,63.59,Pyro;Nyx
 Pyro,Gaslight,Nyx,Nyx II,46.63,Pyro;Nyx
 Pyro,Gaslight,Nyx,Nyx III,81.19,Pyro;Nyx
 Pyro,Gaslight,Nyx,People's Service Station Alpha,81.60,Pyro;Nyx
-Pyro,Gaslight,Nyx,People's Service Station Delta,101.41,Pyro;Nyx
+Pyro,Gaslight,Nyx,People's Service Station Delta,63.59,Pyro;Nyx
 Pyro,Gaslight,Nyx,People's Service Station Lambda,88.17,Pyro;Nyx
 Pyro,Gaslight,Nyx,People's Service Station Theta,103.02,Pyro;Nyx
 Pyro,Gaslight,Nyx,Pyro Gateway,32.85,Pyro;Nyx
@@ -1152,11 +1152,11 @@ Pyro,Gaslight,Stanton,Stanton (Star),123.98,Pyro;Stanton
 Pyro,Gaslight,Stanton,Terra Gateway,148.63,Pyro;Stanton
 Pyro,Megumi Refueling,Nyx,Levski (Delamar),120.73,Pyro;Stanton;Nyx
 Pyro,Megumi Refueling,Nyx,Nyx (Star),135.22,Pyro;Stanton;Nyx
-Pyro,Megumi Refueling,Nyx,Nyx I,136.24,Pyro;Stanton;Nyx
+Pyro,Megumi Refueling,Nyx,Nyx I,136.19,Pyro;Stanton;Nyx
 Pyro,Megumi Refueling,Nyx,Nyx II,130.89,Pyro;Nyx
 Pyro,Megumi Refueling,Nyx,Nyx III,123.88,Pyro;Stanton;Nyx
 Pyro,Megumi Refueling,Nyx,People's Service Station Alpha,141.77,Pyro;Stanton;Nyx
-Pyro,Megumi Refueling,Nyx,People's Service Station Delta,133.42,Pyro;Stanton;Nyx
+Pyro,Megumi Refueling,Nyx,People's Service Station Delta,136.16,Pyro;Stanton;Nyx
 Pyro,Megumi Refueling,Nyx,People's Service Station Lambda,172.42,Pyro;Nyx
 Pyro,Megumi Refueling,Nyx,People's Service Station Theta,162.25,Pyro;Stanton;Nyx
 Pyro,Megumi Refueling,Nyx,Pyro Gateway,117.11,Pyro;Nyx
@@ -1224,11 +1224,11 @@ Pyro,Megumi Refueling,Stanton,Stanton (Star),50.09,Pyro;Stanton
 Pyro,Megumi Refueling,Stanton,Terra Gateway,74.74,Pyro;Stanton
 Pyro,Monox,Nyx,Levski (Delamar),81.89,Pyro;Nyx
 Pyro,Monox,Nyx,Nyx (Star),73.53,Pyro;Nyx
-Pyro,Monox,Nyx,Nyx I,80.26,Pyro;Nyx
+Pyro,Monox,Nyx,Nyx I,80.28,Pyro;Nyx
 Pyro,Monox,Nyx,Nyx II,63.32,Pyro;Nyx
 Pyro,Monox,Nyx,Nyx III,97.87,Pyro;Nyx
 Pyro,Monox,Nyx,People's Service Station Alpha,98.29,Pyro;Nyx
-Pyro,Monox,Nyx,People's Service Station Delta,118.10,Pyro;Nyx
+Pyro,Monox,Nyx,People's Service Station Delta,80.28,Pyro;Nyx
 Pyro,Monox,Nyx,People's Service Station Lambda,104.86,Pyro;Nyx
 Pyro,Monox,Nyx,People's Service Station Theta,119.70,Pyro;Nyx
 Pyro,Monox,Nyx,Pyro Gateway,49.54,Pyro;Nyx
@@ -1296,11 +1296,11 @@ Pyro,Monox,Stanton,Stanton (Star),85.06,Pyro;Stanton
 Pyro,Monox,Stanton,Terra Gateway,109.72,Pyro;Stanton
 Pyro,Nyx Gateway,Nyx,Levski (Delamar),32.35,Pyro;Nyx
 Pyro,Nyx Gateway,Nyx,Nyx (Star),23.99,Pyro;Nyx
-Pyro,Nyx Gateway,Nyx,Nyx I,30.71,Pyro;Nyx
+Pyro,Nyx Gateway,Nyx,Nyx I,30.73,Pyro;Nyx
 Pyro,Nyx Gateway,Nyx,Nyx II,13.78,Pyro;Nyx
 Pyro,Nyx Gateway,Nyx,Nyx III,48.33,Pyro;Nyx
 Pyro,Nyx Gateway,Nyx,People's Service Station Alpha,48.75,Pyro;Nyx
-Pyro,Nyx Gateway,Nyx,People's Service Station Delta,68.56,Pyro;Nyx
+Pyro,Nyx Gateway,Nyx,People's Service Station Delta,30.74,Pyro;Nyx
 Pyro,Nyx Gateway,Nyx,People's Service Station Lambda,55.32,Pyro;Nyx
 Pyro,Nyx Gateway,Nyx,People's Service Station Theta,70.16,Pyro;Nyx
 Pyro,Nyx Gateway,Nyx,Pyro Gateway,0.00,Pyro;Nyx
@@ -1368,11 +1368,11 @@ Pyro,Nyx Gateway,Stanton,Stanton (Star),113.73,Pyro;Nyx;Stanton
 Pyro,Nyx Gateway,Stanton,Terra Gateway,156.37,Pyro;Stanton
 Pyro,Patch City,Nyx,Levski (Delamar),88.42,Pyro;Nyx
 Pyro,Patch City,Nyx,Nyx (Star),80.06,Pyro;Nyx
-Pyro,Patch City,Nyx,Nyx I,86.78,Pyro;Nyx
+Pyro,Patch City,Nyx,Nyx I,86.80,Pyro;Nyx
 Pyro,Patch City,Nyx,Nyx II,69.85,Pyro;Nyx
 Pyro,Patch City,Nyx,Nyx III,104.40,Pyro;Nyx
 Pyro,Patch City,Nyx,People's Service Station Alpha,104.82,Pyro;Nyx
-Pyro,Patch City,Nyx,People's Service Station Delta,124.63,Pyro;Nyx
+Pyro,Patch City,Nyx,People's Service Station Delta,86.81,Pyro;Nyx
 Pyro,Patch City,Nyx,People's Service Station Lambda,111.39,Pyro;Nyx
 Pyro,Patch City,Nyx,People's Service Station Theta,126.23,Pyro;Nyx
 Pyro,Patch City,Nyx,Pyro Gateway,56.07,Pyro;Nyx
@@ -1440,11 +1440,11 @@ Pyro,Patch City,Stanton,Stanton (Star),82.82,Pyro;Stanton
 Pyro,Patch City,Stanton,Terra Gateway,107.47,Pyro;Stanton
 Pyro,PYR1 L1,Nyx,Levski (Delamar),76.34,Pyro;Nyx
 Pyro,PYR1 L1,Nyx,Nyx (Star),67.98,Pyro;Nyx
-Pyro,PYR1 L1,Nyx,Nyx I,74.70,Pyro;Nyx
+Pyro,PYR1 L1,Nyx,Nyx I,74.72,Pyro;Nyx
 Pyro,PYR1 L1,Nyx,Nyx II,57.77,Pyro;Nyx
 Pyro,PYR1 L1,Nyx,Nyx III,92.32,Pyro;Nyx
 Pyro,PYR1 L1,Nyx,People's Service Station Alpha,92.74,Pyro;Nyx
-Pyro,PYR1 L1,Nyx,People's Service Station Delta,112.55,Pyro;Nyx
+Pyro,PYR1 L1,Nyx,People's Service Station Delta,74.73,Pyro;Nyx
 Pyro,PYR1 L1,Nyx,People's Service Station Lambda,99.31,Pyro;Nyx
 Pyro,PYR1 L1,Nyx,People's Service Station Theta,114.15,Pyro;Nyx
 Pyro,PYR1 L1,Nyx,Pyro Gateway,43.99,Pyro;Nyx
@@ -1512,11 +1512,11 @@ Pyro,PYR1 L1,Stanton,Stanton (Star),87.79,Pyro;Stanton
 Pyro,PYR1 L1,Stanton,Terra Gateway,112.45,Pyro;Stanton
 Pyro,PYR1 L2,Nyx,Levski (Delamar),75.03,Pyro;Nyx
 Pyro,PYR1 L2,Nyx,Nyx (Star),66.68,Pyro;Nyx
-Pyro,PYR1 L2,Nyx,Nyx I,73.40,Pyro;Nyx
+Pyro,PYR1 L2,Nyx,Nyx I,73.42,Pyro;Nyx
 Pyro,PYR1 L2,Nyx,Nyx II,56.47,Pyro;Nyx
 Pyro,PYR1 L2,Nyx,Nyx III,91.02,Pyro;Nyx
 Pyro,PYR1 L2,Nyx,People's Service Station Alpha,91.43,Pyro;Nyx
-Pyro,PYR1 L2,Nyx,People's Service Station Delta,111.25,Pyro;Nyx
+Pyro,PYR1 L2,Nyx,People's Service Station Delta,73.42,Pyro;Nyx
 Pyro,PYR1 L2,Nyx,People's Service Station Lambda,98.00,Pyro;Nyx
 Pyro,PYR1 L2,Nyx,People's Service Station Theta,112.85,Pyro;Nyx
 Pyro,PYR1 L2,Nyx,Pyro Gateway,42.69,Pyro;Nyx
@@ -1584,11 +1584,11 @@ Pyro,PYR1 L2,Stanton,Stanton (Star),89.18,Pyro;Stanton
 Pyro,PYR1 L2,Stanton,Terra Gateway,113.84,Pyro;Stanton
 Pyro,PYR1 L3,Nyx,Levski (Delamar),90.31,Pyro;Nyx
 Pyro,PYR1 L3,Nyx,Nyx (Star),81.96,Pyro;Nyx
-Pyro,PYR1 L3,Nyx,Nyx I,88.68,Pyro;Nyx
+Pyro,PYR1 L3,Nyx,Nyx I,88.70,Pyro;Nyx
 Pyro,PYR1 L3,Nyx,Nyx II,71.75,Pyro;Nyx
 Pyro,PYR1 L3,Nyx,Nyx III,106.30,Pyro;Nyx
 Pyro,PYR1 L3,Nyx,People's Service Station Alpha,106.71,Pyro;Nyx
-Pyro,PYR1 L3,Nyx,People's Service Station Delta,126.52,Pyro;Nyx
+Pyro,PYR1 L3,Nyx,People's Service Station Delta,88.70,Pyro;Nyx
 Pyro,PYR1 L3,Nyx,People's Service Station Lambda,113.28,Pyro;Nyx
 Pyro,PYR1 L3,Nyx,People's Service Station Theta,128.13,Pyro;Nyx
 Pyro,PYR1 L3,Nyx,Pyro Gateway,57.97,Pyro;Nyx
@@ -1656,11 +1656,11 @@ Pyro,PYR1 L3,Stanton,Stanton (Star),74.59,Pyro;Stanton
 Pyro,PYR1 L3,Stanton,Terra Gateway,99.24,Pyro;Stanton
 Pyro,PYR1 L4,Nyx,Levski (Delamar),75.91,Pyro;Nyx
 Pyro,PYR1 L4,Nyx,Nyx (Star),67.55,Pyro;Nyx
-Pyro,PYR1 L4,Nyx,Nyx I,74.28,Pyro;Nyx
+Pyro,PYR1 L4,Nyx,Nyx I,74.30,Pyro;Nyx
 Pyro,PYR1 L4,Nyx,Nyx II,57.34,Pyro;Nyx
 Pyro,PYR1 L4,Nyx,Nyx III,91.90,Pyro;Nyx
 Pyro,PYR1 L4,Nyx,People's Service Station Alpha,92.31,Pyro;Nyx
-Pyro,PYR1 L4,Nyx,People's Service Station Delta,112.12,Pyro;Nyx
+Pyro,PYR1 L4,Nyx,People's Service Station Delta,74.30,Pyro;Nyx
 Pyro,PYR1 L4,Nyx,People's Service Station Lambda,98.88,Pyro;Nyx
 Pyro,PYR1 L4,Nyx,People's Service Station Theta,113.73,Pyro;Nyx
 Pyro,PYR1 L4,Nyx,Pyro Gateway,43.56,Pyro;Nyx
@@ -1728,11 +1728,11 @@ Pyro,PYR1 L4,Stanton,Stanton (Star),88.85,Pyro;Stanton
 Pyro,PYR1 L4,Stanton,Terra Gateway,113.51,Pyro;Stanton
 Pyro,PYR1 L5,Nyx,Levski (Delamar),83.29,Pyro;Nyx
 Pyro,PYR1 L5,Nyx,Nyx (Star),74.93,Pyro;Nyx
-Pyro,PYR1 L5,Nyx,Nyx I,81.66,Pyro;Nyx
+Pyro,PYR1 L5,Nyx,Nyx I,81.68,Pyro;Nyx
 Pyro,PYR1 L5,Nyx,Nyx II,64.72,Pyro;Nyx
 Pyro,PYR1 L5,Nyx,Nyx III,99.27,Pyro;Nyx
 Pyro,PYR1 L5,Nyx,People's Service Station Alpha,99.69,Pyro;Nyx
-Pyro,PYR1 L5,Nyx,People's Service Station Delta,119.50,Pyro;Nyx
+Pyro,PYR1 L5,Nyx,People's Service Station Delta,81.68,Pyro;Nyx
 Pyro,PYR1 L5,Nyx,People's Service Station Lambda,106.26,Pyro;Nyx
 Pyro,PYR1 L5,Nyx,People's Service Station Theta,121.10,Pyro;Nyx
 Pyro,PYR1 L5,Nyx,Pyro Gateway,50.94,Pyro;Nyx
@@ -1800,11 +1800,11 @@ Pyro,PYR1 L5,Stanton,Stanton (Star),81.55,Pyro;Stanton
 Pyro,PYR1 L5,Stanton,Terra Gateway,106.21,Pyro;Stanton
 Pyro,PYR2 L1,Nyx,Levski (Delamar),82.04,Pyro;Nyx
 Pyro,PYR2 L1,Nyx,Nyx (Star),73.69,Pyro;Nyx
-Pyro,PYR2 L1,Nyx,Nyx I,80.41,Pyro;Nyx
+Pyro,PYR2 L1,Nyx,Nyx I,80.43,Pyro;Nyx
 Pyro,PYR2 L1,Nyx,Nyx II,63.48,Pyro;Nyx
 Pyro,PYR2 L1,Nyx,Nyx III,98.03,Pyro;Nyx
 Pyro,PYR2 L1,Nyx,People's Service Station Alpha,98.44,Pyro;Nyx
-Pyro,PYR2 L1,Nyx,People's Service Station Delta,118.25,Pyro;Nyx
+Pyro,PYR2 L1,Nyx,People's Service Station Delta,80.43,Pyro;Nyx
 Pyro,PYR2 L1,Nyx,People's Service Station Lambda,105.01,Pyro;Nyx
 Pyro,PYR2 L1,Nyx,People's Service Station Theta,119.86,Pyro;Nyx
 Pyro,PYR2 L1,Nyx,Pyro Gateway,49.70,Pyro;Nyx
@@ -1872,11 +1872,11 @@ Pyro,PYR2 L1,Stanton,Stanton (Star),84.46,Pyro;Stanton
 Pyro,PYR2 L1,Stanton,Terra Gateway,109.11,Pyro;Stanton
 Pyro,PYR2 L2,Nyx,Levski (Delamar),81.92,Pyro;Nyx
 Pyro,PYR2 L2,Nyx,Nyx (Star),73.57,Pyro;Nyx
-Pyro,PYR2 L2,Nyx,Nyx I,80.29,Pyro;Nyx
+Pyro,PYR2 L2,Nyx,Nyx I,80.31,Pyro;Nyx
 Pyro,PYR2 L2,Nyx,Nyx II,63.36,Pyro;Nyx
 Pyro,PYR2 L2,Nyx,Nyx III,97.91,Pyro;Nyx
 Pyro,PYR2 L2,Nyx,People's Service Station Alpha,98.32,Pyro;Nyx
-Pyro,PYR2 L2,Nyx,People's Service Station Delta,118.14,Pyro;Nyx
+Pyro,PYR2 L2,Nyx,People's Service Station Delta,80.31,Pyro;Nyx
 Pyro,PYR2 L2,Nyx,People's Service Station Lambda,104.89,Pyro;Nyx
 Pyro,PYR2 L2,Nyx,People's Service Station Theta,119.74,Pyro;Nyx
 Pyro,PYR2 L2,Nyx,Pyro Gateway,49.58,Pyro;Nyx
@@ -1944,11 +1944,11 @@ Pyro,PYR2 L2,Stanton,Stanton (Star),85.53,Pyro;Stanton
 Pyro,PYR2 L2,Stanton,Terra Gateway,110.18,Pyro;Stanton
 Pyro,PYR2 L3,Nyx,Levski (Delamar),88.96,Pyro;Nyx
 Pyro,PYR2 L3,Nyx,Nyx (Star),80.61,Pyro;Nyx
-Pyro,PYR2 L3,Nyx,Nyx I,87.33,Pyro;Nyx
+Pyro,PYR2 L3,Nyx,Nyx I,87.35,Pyro;Nyx
 Pyro,PYR2 L3,Nyx,Nyx II,70.40,Pyro;Nyx
 Pyro,PYR2 L3,Nyx,Nyx III,104.95,Pyro;Nyx
 Pyro,PYR2 L3,Nyx,People's Service Station Alpha,105.36,Pyro;Nyx
-Pyro,PYR2 L3,Nyx,People's Service Station Delta,125.18,Pyro;Nyx
+Pyro,PYR2 L3,Nyx,People's Service Station Delta,87.35,Pyro;Nyx
 Pyro,PYR2 L3,Nyx,People's Service Station Lambda,111.93,Pyro;Nyx
 Pyro,PYR2 L3,Nyx,People's Service Station Theta,126.78,Pyro;Nyx
 Pyro,PYR2 L3,Nyx,Pyro Gateway,56.62,Pyro;Nyx
@@ -2016,11 +2016,11 @@ Pyro,PYR2 L3,Stanton,Stanton (Star),76.05,Pyro;Stanton
 Pyro,PYR2 L3,Stanton,Terra Gateway,100.70,Pyro;Stanton
 Pyro,PYR2 L5,Nyx,Levski (Delamar),72.33,Pyro;Nyx
 Pyro,PYR2 L5,Nyx,Nyx (Star),63.97,Pyro;Nyx
-Pyro,PYR2 L5,Nyx,Nyx I,70.70,Pyro;Nyx
+Pyro,PYR2 L5,Nyx,Nyx I,70.72,Pyro;Nyx
 Pyro,PYR2 L5,Nyx,Nyx II,53.76,Pyro;Nyx
 Pyro,PYR2 L5,Nyx,Nyx III,88.31,Pyro;Nyx
 Pyro,PYR2 L5,Nyx,People's Service Station Alpha,88.73,Pyro;Nyx
-Pyro,PYR2 L5,Nyx,People's Service Station Delta,108.54,Pyro;Nyx
+Pyro,PYR2 L5,Nyx,People's Service Station Delta,70.72,Pyro;Nyx
 Pyro,PYR2 L5,Nyx,People's Service Station Lambda,95.30,Pyro;Nyx
 Pyro,PYR2 L5,Nyx,People's Service Station Theta,110.14,Pyro;Nyx
 Pyro,PYR2 L5,Nyx,Pyro Gateway,39.98,Pyro;Nyx
@@ -2088,11 +2088,11 @@ Pyro,PYR2 L5,Stanton,Stanton (Star),91.95,Pyro;Stanton
 Pyro,PYR2 L5,Stanton,Terra Gateway,116.60,Pyro;Stanton
 Pyro,PYR3 L2,Nyx,Levski (Delamar),80.09,Pyro;Nyx
 Pyro,PYR3 L2,Nyx,Nyx (Star),71.73,Pyro;Nyx
-Pyro,PYR3 L2,Nyx,Nyx I,78.45,Pyro;Nyx
+Pyro,PYR3 L2,Nyx,Nyx I,78.47,Pyro;Nyx
 Pyro,PYR3 L2,Nyx,Nyx II,61.52,Pyro;Nyx
 Pyro,PYR3 L2,Nyx,Nyx III,96.07,Pyro;Nyx
 Pyro,PYR3 L2,Nyx,People's Service Station Alpha,96.49,Pyro;Nyx
-Pyro,PYR3 L2,Nyx,People's Service Station Delta,116.30,Pyro;Nyx
+Pyro,PYR3 L2,Nyx,People's Service Station Delta,78.48,Pyro;Nyx
 Pyro,PYR3 L2,Nyx,People's Service Station Lambda,103.06,Pyro;Nyx
 Pyro,PYR3 L2,Nyx,People's Service Station Theta,117.90,Pyro;Nyx
 Pyro,PYR3 L2,Nyx,Pyro Gateway,47.74,Pyro;Nyx
@@ -2160,11 +2160,11 @@ Pyro,PYR3 L2,Stanton,Stanton (Star),89.39,Pyro;Stanton
 Pyro,PYR3 L2,Stanton,Terra Gateway,114.04,Pyro;Stanton
 Pyro,PYR3 L4,Nyx,Levski (Delamar),65.47,Pyro;Nyx
 Pyro,PYR3 L4,Nyx,Nyx (Star),57.11,Pyro;Nyx
-Pyro,PYR3 L4,Nyx,Nyx I,63.83,Pyro;Nyx
+Pyro,PYR3 L4,Nyx,Nyx I,63.85,Pyro;Nyx
 Pyro,PYR3 L4,Nyx,Nyx II,46.90,Pyro;Nyx
 Pyro,PYR3 L4,Nyx,Nyx III,81.45,Pyro;Nyx
 Pyro,PYR3 L4,Nyx,People's Service Station Alpha,81.87,Pyro;Nyx
-Pyro,PYR3 L4,Nyx,People's Service Station Delta,101.68,Pyro;Nyx
+Pyro,PYR3 L4,Nyx,People's Service Station Delta,63.85,Pyro;Nyx
 Pyro,PYR3 L4,Nyx,People's Service Station Lambda,88.44,Pyro;Nyx
 Pyro,PYR3 L4,Nyx,People's Service Station Theta,103.28,Pyro;Nyx
 Pyro,PYR3 L4,Nyx,Pyro Gateway,33.12,Pyro;Nyx
@@ -2232,11 +2232,11 @@ Pyro,PYR3 L4,Stanton,Stanton (Star),98.70,Pyro;Stanton
 Pyro,PYR3 L4,Stanton,Terra Gateway,123.35,Pyro;Stanton
 Pyro,PYR3 L5,Nyx,Levski (Delamar),100.58,Pyro;Nyx
 Pyro,PYR3 L5,Nyx,Nyx (Star),92.22,Pyro;Nyx
-Pyro,PYR3 L5,Nyx,Nyx I,98.94,Pyro;Nyx
+Pyro,PYR3 L5,Nyx,Nyx I,98.96,Pyro;Nyx
 Pyro,PYR3 L5,Nyx,Nyx II,82.01,Pyro;Nyx
 Pyro,PYR3 L5,Nyx,Nyx III,116.56,Pyro;Nyx
 Pyro,PYR3 L5,Nyx,People's Service Station Alpha,116.98,Pyro;Nyx
-Pyro,PYR3 L5,Nyx,People's Service Station Delta,136.79,Pyro;Nyx
+Pyro,PYR3 L5,Nyx,People's Service Station Delta,98.96,Pyro;Nyx
 Pyro,PYR3 L5,Nyx,People's Service Station Lambda,123.55,Pyro;Nyx
 Pyro,PYR3 L5,Nyx,People's Service Station Theta,138.39,Pyro;Nyx
 Pyro,PYR3 L5,Nyx,Pyro Gateway,68.23,Pyro;Nyx
@@ -2304,11 +2304,11 @@ Pyro,PYR3 L5,Stanton,Stanton (Star),63.67,Pyro;Stanton
 Pyro,PYR3 L5,Stanton,Terra Gateway,88.32,Pyro;Stanton
 Pyro,PYR5 L1,Nyx,Levski (Delamar),64.19,Pyro;Nyx
 Pyro,PYR5 L1,Nyx,Nyx (Star),55.83,Pyro;Nyx
-Pyro,PYR5 L1,Nyx,Nyx I,62.56,Pyro;Nyx
+Pyro,PYR5 L1,Nyx,Nyx I,62.58,Pyro;Nyx
 Pyro,PYR5 L1,Nyx,Nyx II,45.62,Pyro;Nyx
 Pyro,PYR5 L1,Nyx,Nyx III,80.18,Pyro;Nyx
 Pyro,PYR5 L1,Nyx,People's Service Station Alpha,80.59,Pyro;Nyx
-Pyro,PYR5 L1,Nyx,People's Service Station Delta,100.40,Pyro;Nyx
+Pyro,PYR5 L1,Nyx,People's Service Station Delta,62.58,Pyro;Nyx
 Pyro,PYR5 L1,Nyx,People's Service Station Lambda,87.16,Pyro;Nyx
 Pyro,PYR5 L1,Nyx,People's Service Station Theta,102.00,Pyro;Nyx
 Pyro,PYR5 L1,Nyx,Pyro Gateway,31.84,Pyro;Nyx
@@ -2376,11 +2376,11 @@ Pyro,PYR5 L1,Stanton,Stanton (Star),115.89,Pyro;Stanton
 Pyro,PYR5 L1,Stanton,Terra Gateway,140.54,Pyro;Stanton
 Pyro,PYR5 L3,Nyx,Levski (Delamar),114.92,Pyro;Stanton;Nyx
 Pyro,PYR5 L3,Nyx,Nyx (Star),116.06,Pyro;Nyx
-Pyro,PYR5 L3,Nyx,Nyx I,122.78,Pyro;Nyx
+Pyro,PYR5 L3,Nyx,Nyx I,122.80,Pyro;Nyx
 Pyro,PYR5 L3,Nyx,Nyx II,105.85,Pyro;Nyx
 Pyro,PYR5 L3,Nyx,Nyx III,118.07,Pyro;Stanton;Nyx
 Pyro,PYR5 L3,Nyx,People's Service Station Alpha,135.95,Pyro;Stanton;Nyx
-Pyro,PYR5 L3,Nyx,People's Service Station Delta,127.61,Pyro;Stanton;Nyx
+Pyro,PYR5 L3,Nyx,People's Service Station Delta,122.81,Pyro;Nyx
 Pyro,PYR5 L3,Nyx,People's Service Station Lambda,147.39,Pyro;Nyx
 Pyro,PYR5 L3,Nyx,People's Service Station Theta,156.43,Pyro;Stanton;Nyx
 Pyro,PYR5 L3,Nyx,Pyro Gateway,92.07,Pyro;Nyx
@@ -2448,11 +2448,11 @@ Pyro,PYR5 L3,Stanton,Stanton (Star),44.27,Pyro;Stanton
 Pyro,PYR5 L3,Stanton,Terra Gateway,68.93,Pyro;Stanton
 Pyro,PYR6 L1,Nyx,Levski (Delamar),115.45,Pyro;Nyx
 Pyro,PYR6 L1,Nyx,Nyx (Star),107.09,Pyro;Nyx
-Pyro,PYR6 L1,Nyx,Nyx I,113.81,Pyro;Nyx
+Pyro,PYR6 L1,Nyx,Nyx I,113.83,Pyro;Nyx
 Pyro,PYR6 L1,Nyx,Nyx II,96.88,Pyro;Nyx
 Pyro,PYR6 L1,Nyx,Nyx III,131.43,Pyro;Nyx
 Pyro,PYR6 L1,Nyx,People's Service Station Alpha,131.85,Pyro;Nyx
-Pyro,PYR6 L1,Nyx,People's Service Station Delta,151.66,Pyro;Nyx
+Pyro,PYR6 L1,Nyx,People's Service Station Delta,113.83,Pyro;Nyx
 Pyro,PYR6 L1,Nyx,People's Service Station Lambda,138.42,Pyro;Nyx
 Pyro,PYR6 L1,Nyx,People's Service Station Theta,153.26,Pyro;Nyx
 Pyro,PYR6 L1,Nyx,Pyro Gateway,83.10,Pyro;Nyx
@@ -2520,11 +2520,11 @@ Pyro,PYR6 L1,Stanton,Stanton (Star),110.08,Pyro;Stanton
 Pyro,PYR6 L1,Stanton,Terra Gateway,134.73,Pyro;Stanton
 Pyro,PYR6 L2,Nyx,Levski (Delamar),119.95,Pyro;Nyx
 Pyro,PYR6 L2,Nyx,Nyx (Star),111.59,Pyro;Nyx
-Pyro,PYR6 L2,Nyx,Nyx I,118.32,Pyro;Nyx
+Pyro,PYR6 L2,Nyx,Nyx I,118.34,Pyro;Nyx
 Pyro,PYR6 L2,Nyx,Nyx II,101.38,Pyro;Nyx
 Pyro,PYR6 L2,Nyx,Nyx III,135.94,Pyro;Nyx
 Pyro,PYR6 L2,Nyx,People's Service Station Alpha,136.35,Pyro;Nyx
-Pyro,PYR6 L2,Nyx,People's Service Station Delta,156.16,Pyro;Nyx
+Pyro,PYR6 L2,Nyx,People's Service Station Delta,118.34,Pyro;Nyx
 Pyro,PYR6 L2,Nyx,People's Service Station Lambda,142.92,Pyro;Nyx
 Pyro,PYR6 L2,Nyx,People's Service Station Theta,157.77,Pyro;Nyx
 Pyro,PYR6 L2,Nyx,Pyro Gateway,87.60,Pyro;Nyx
@@ -2592,11 +2592,11 @@ Pyro,PYR6 L2,Stanton,Stanton (Star),112.96,Pyro;Stanton
 Pyro,PYR6 L2,Stanton,Terra Gateway,137.61,Pyro;Stanton
 Pyro,Pyro (Star),Nyx,Levski (Delamar),82.78,Pyro;Nyx
 Pyro,Pyro (Star),Nyx,Nyx (Star),74.42,Pyro;Nyx
-Pyro,Pyro (Star),Nyx,Nyx I,81.14,Pyro;Nyx
+Pyro,Pyro (Star),Nyx,Nyx I,81.16,Pyro;Nyx
 Pyro,Pyro (Star),Nyx,Nyx II,64.21,Pyro;Nyx
 Pyro,Pyro (Star),Nyx,Nyx III,98.76,Pyro;Nyx
 Pyro,Pyro (Star),Nyx,People's Service Station Alpha,99.18,Pyro;Nyx
-Pyro,Pyro (Star),Nyx,People's Service Station Delta,118.99,Pyro;Nyx
+Pyro,Pyro (Star),Nyx,People's Service Station Delta,81.17,Pyro;Nyx
 Pyro,Pyro (Star),Nyx,People's Service Station Lambda,105.75,Pyro;Nyx
 Pyro,Pyro (Star),Nyx,People's Service Station Theta,120.59,Pyro;Nyx
 Pyro,Pyro (Star),Nyx,Pyro Gateway,50.43,Pyro;Nyx
@@ -2664,11 +2664,11 @@ Pyro,Pyro (Star),Stanton,Stanton (Star),81.36,Pyro;Stanton
 Pyro,Pyro (Star),Stanton,Terra Gateway,106.01,Pyro;Stanton
 Pyro,Pyro I,Nyx,Levski (Delamar),75.72,Pyro;Nyx
 Pyro,Pyro I,Nyx,Nyx (Star),67.36,Pyro;Nyx
-Pyro,Pyro I,Nyx,Nyx I,74.08,Pyro;Nyx
+Pyro,Pyro I,Nyx,Nyx I,74.11,Pyro;Nyx
 Pyro,Pyro I,Nyx,Nyx II,57.15,Pyro;Nyx
 Pyro,Pyro I,Nyx,Nyx III,91.70,Pyro;Nyx
 Pyro,Pyro I,Nyx,People's Service Station Alpha,92.12,Pyro;Nyx
-Pyro,Pyro I,Nyx,People's Service Station Delta,111.93,Pyro;Nyx
+Pyro,Pyro I,Nyx,People's Service Station Delta,74.11,Pyro;Nyx
 Pyro,Pyro I,Nyx,People's Service Station Lambda,98.69,Pyro;Nyx
 Pyro,Pyro I,Nyx,People's Service Station Theta,113.53,Pyro;Nyx
 Pyro,Pyro I,Nyx,Pyro Gateway,43.37,Pyro;Nyx
@@ -2736,11 +2736,11 @@ Pyro,Pyro I,Stanton,Stanton (Star),88.46,Pyro;Stanton
 Pyro,Pyro I,Stanton,Terra Gateway,113.11,Pyro;Stanton
 Pyro,Pyro IV,Nyx,Levski (Delamar),64.68,Pyro;Nyx
 Pyro,Pyro IV,Nyx,Nyx (Star),56.33,Pyro;Nyx
-Pyro,Pyro IV,Nyx,Nyx I,63.05,Pyro;Nyx
+Pyro,Pyro IV,Nyx,Nyx I,63.07,Pyro;Nyx
 Pyro,Pyro IV,Nyx,Nyx II,46.12,Pyro;Nyx
 Pyro,Pyro IV,Nyx,Nyx III,80.67,Pyro;Nyx
 Pyro,Pyro IV,Nyx,People's Service Station Alpha,81.08,Pyro;Nyx
-Pyro,Pyro IV,Nyx,People's Service Station Delta,100.90,Pyro;Nyx
+Pyro,Pyro IV,Nyx,People's Service Station Delta,63.07,Pyro;Nyx
 Pyro,Pyro IV,Nyx,People's Service Station Lambda,87.65,Pyro;Nyx
 Pyro,Pyro IV,Nyx,People's Service Station Theta,102.50,Pyro;Nyx
 Pyro,Pyro IV,Nyx,Pyro Gateway,32.34,Pyro;Nyx
@@ -2808,11 +2808,11 @@ Pyro,Pyro IV,Stanton,Stanton (Star),120.13,Pyro;Stanton
 Pyro,Pyro IV,Stanton,Terra Gateway,144.79,Pyro;Stanton
 Pyro,Pyro V,Nyx,Levski (Delamar),64.41,Pyro;Nyx
 Pyro,Pyro V,Nyx,Nyx (Star),56.06,Pyro;Nyx
-Pyro,Pyro V,Nyx,Nyx I,62.78,Pyro;Nyx
+Pyro,Pyro V,Nyx,Nyx I,62.80,Pyro;Nyx
 Pyro,Pyro V,Nyx,Nyx II,45.85,Pyro;Nyx
 Pyro,Pyro V,Nyx,Nyx III,80.40,Pyro;Nyx
 Pyro,Pyro V,Nyx,People's Service Station Alpha,80.81,Pyro;Nyx
-Pyro,Pyro V,Nyx,People's Service Station Delta,100.63,Pyro;Nyx
+Pyro,Pyro V,Nyx,People's Service Station Delta,62.80,Pyro;Nyx
 Pyro,Pyro V,Nyx,People's Service Station Lambda,87.39,Pyro;Nyx
 Pyro,Pyro V,Nyx,People's Service Station Theta,102.23,Pyro;Nyx
 Pyro,Pyro V,Nyx,Pyro Gateway,32.07,Pyro;Nyx
@@ -2880,11 +2880,11 @@ Pyro,Pyro V,Stanton,Stanton (Star),119.93,Pyro;Stanton
 Pyro,Pyro V,Stanton,Terra Gateway,144.58,Pyro;Stanton
 Pyro,Rat's Nest,Nyx,Levski (Delamar),61.97,Pyro;Nyx
 Pyro,Rat's Nest,Nyx,Nyx (Star),53.61,Pyro;Nyx
-Pyro,Rat's Nest,Nyx,Nyx I,60.34,Pyro;Nyx
+Pyro,Rat's Nest,Nyx,Nyx I,60.36,Pyro;Nyx
 Pyro,Rat's Nest,Nyx,Nyx II,43.40,Pyro;Nyx
 Pyro,Rat's Nest,Nyx,Nyx III,77.95,Pyro;Nyx
 Pyro,Rat's Nest,Nyx,People's Service Station Alpha,78.37,Pyro;Nyx
-Pyro,Rat's Nest,Nyx,People's Service Station Delta,98.18,Pyro;Nyx
+Pyro,Rat's Nest,Nyx,People's Service Station Delta,60.36,Pyro;Nyx
 Pyro,Rat's Nest,Nyx,People's Service Station Lambda,84.94,Pyro;Nyx
 Pyro,Rat's Nest,Nyx,People's Service Station Theta,99.78,Pyro;Nyx
 Pyro,Rat's Nest,Nyx,Pyro Gateway,29.62,Pyro;Nyx
@@ -2952,11 +2952,11 @@ Pyro,Rat's Nest,Stanton,Stanton (Star),118.52,Pyro;Stanton
 Pyro,Rat's Nest,Stanton,Terra Gateway,143.17,Pyro;Stanton
 Pyro,Rod's Fuel 'n Supplies,Nyx,Levski (Delamar),112.94,Pyro;Nyx
 Pyro,Rod's Fuel 'n Supplies,Nyx,Nyx (Star),104.58,Pyro;Nyx
-Pyro,Rod's Fuel 'n Supplies,Nyx,Nyx I,111.31,Pyro;Nyx
+Pyro,Rod's Fuel 'n Supplies,Nyx,Nyx I,111.33,Pyro;Nyx
 Pyro,Rod's Fuel 'n Supplies,Nyx,Nyx II,94.37,Pyro;Nyx
 Pyro,Rod's Fuel 'n Supplies,Nyx,Nyx III,128.93,Pyro;Nyx
 Pyro,Rod's Fuel 'n Supplies,Nyx,People's Service Station Alpha,129.34,Pyro;Nyx
-Pyro,Rod's Fuel 'n Supplies,Nyx,People's Service Station Delta,149.15,Pyro;Nyx
+Pyro,Rod's Fuel 'n Supplies,Nyx,People's Service Station Delta,111.33,Pyro;Nyx
 Pyro,Rod's Fuel 'n Supplies,Nyx,People's Service Station Lambda,135.91,Pyro;Nyx
 Pyro,Rod's Fuel 'n Supplies,Nyx,People's Service Station Theta,150.76,Pyro;Nyx
 Pyro,Rod's Fuel 'n Supplies,Nyx,Pyro Gateway,80.59,Pyro;Nyx
@@ -3024,11 +3024,11 @@ Pyro,Rod's Fuel 'n Supplies,Stanton,Stanton (Star),80.64,Pyro;Stanton
 Pyro,Rod's Fuel 'n Supplies,Stanton,Terra Gateway,105.30,Pyro;Stanton
 Pyro,Stanton Gateway,Nyx,Levski (Delamar),98.94,Pyro;Stanton;Nyx
 Pyro,Stanton Gateway,Nyx,Nyx (Star),113.43,Pyro;Stanton;Nyx
-Pyro,Stanton Gateway,Nyx,Nyx I,114.45,Pyro;Stanton;Nyx
+Pyro,Stanton Gateway,Nyx,Nyx I,114.40,Pyro;Stanton;Nyx
 Pyro,Stanton Gateway,Nyx,Nyx II,117.20,Pyro;Nyx
 Pyro,Stanton Gateway,Nyx,Nyx III,102.09,Pyro;Stanton;Nyx
 Pyro,Stanton Gateway,Nyx,People's Service Station Alpha,119.98,Pyro;Stanton;Nyx
-Pyro,Stanton Gateway,Nyx,People's Service Station Delta,111.63,Pyro;Stanton;Nyx
+Pyro,Stanton Gateway,Nyx,People's Service Station Delta,114.37,Pyro;Stanton;Nyx
 Pyro,Stanton Gateway,Nyx,People's Service Station Lambda,158.31,Pyro;Stanton;Nyx
 Pyro,Stanton Gateway,Nyx,People's Service Station Theta,140.46,Pyro;Stanton;Nyx
 Pyro,Stanton Gateway,Nyx,Pyro Gateway,103.42,Pyro;Nyx
@@ -3096,11 +3096,11 @@ Pyro,Stanton Gateway,Stanton,Stanton (Star),28.30,Pyro;Stanton
 Pyro,Stanton Gateway,Stanton,Terra Gateway,52.95,Pyro;Stanton
 Pyro,Starlight Service Station,Nyx,Levski (Delamar),79.71,Pyro;Nyx
 Pyro,Starlight Service Station,Nyx,Nyx (Star),71.35,Pyro;Nyx
-Pyro,Starlight Service Station,Nyx,Nyx I,78.07,Pyro;Nyx
+Pyro,Starlight Service Station,Nyx,Nyx I,78.09,Pyro;Nyx
 Pyro,Starlight Service Station,Nyx,Nyx II,61.14,Pyro;Nyx
 Pyro,Starlight Service Station,Nyx,Nyx III,95.69,Pyro;Nyx
 Pyro,Starlight Service Station,Nyx,People's Service Station Alpha,96.11,Pyro;Nyx
-Pyro,Starlight Service Station,Nyx,People's Service Station Delta,115.92,Pyro;Nyx
+Pyro,Starlight Service Station,Nyx,People's Service Station Delta,78.10,Pyro;Nyx
 Pyro,Starlight Service Station,Nyx,People's Service Station Lambda,102.68,Pyro;Nyx
 Pyro,Starlight Service Station,Nyx,People's Service Station Theta,117.52,Pyro;Nyx
 Pyro,Starlight Service Station,Nyx,Pyro Gateway,47.36,Pyro;Nyx
@@ -3168,11 +3168,11 @@ Pyro,Starlight Service Station,Stanton,Stanton (Star),87.77,Pyro;Stanton
 Pyro,Starlight Service Station,Stanton,Terra Gateway,112.42,Pyro;Stanton
 Pyro,Terminus,Nyx,Levski (Delamar),117.87,Pyro;Nyx
 Pyro,Terminus,Nyx,Nyx (Star),109.51,Pyro;Nyx
-Pyro,Terminus,Nyx,Nyx I,116.24,Pyro;Nyx
+Pyro,Terminus,Nyx,Nyx I,116.26,Pyro;Nyx
 Pyro,Terminus,Nyx,Nyx II,99.30,Pyro;Nyx
 Pyro,Terminus,Nyx,Nyx III,133.86,Pyro;Nyx
 Pyro,Terminus,Nyx,People's Service Station Alpha,134.27,Pyro;Nyx
-Pyro,Terminus,Nyx,People's Service Station Delta,154.08,Pyro;Nyx
+Pyro,Terminus,Nyx,People's Service Station Delta,116.26,Pyro;Nyx
 Pyro,Terminus,Nyx,People's Service Station Lambda,140.84,Pyro;Nyx
 Pyro,Terminus,Nyx,People's Service Station Theta,155.69,Pyro;Nyx
 Pyro,Terminus,Nyx,Pyro Gateway,85.52,Pyro;Nyx
@@ -3240,11 +3240,11 @@ Pyro,Terminus,Stanton,Stanton (Star),110.97,Pyro;Stanton
 Pyro,Terminus,Stanton,Terra Gateway,135.63,Pyro;Stanton
 Stanton,ARC-L1 Wide Forest Station,Nyx,Levski (Delamar),104.88,Stanton;Nyx
 Stanton,ARC-L1 Wide Forest Station,Nyx,Nyx (Star),119.36,Stanton;Nyx
-Stanton,ARC-L1 Wide Forest Station,Nyx,Nyx I,120.39,Stanton;Nyx
+Stanton,ARC-L1 Wide Forest Station,Nyx,Nyx I,120.34,Stanton;Nyx
 Stanton,ARC-L1 Wide Forest Station,Nyx,Nyx II,127.05,Stanton;Nyx
 Stanton,ARC-L1 Wide Forest Station,Nyx,Nyx III,108.03,Stanton;Nyx
 Stanton,ARC-L1 Wide Forest Station,Nyx,People's Service Station Alpha,125.92,Stanton;Nyx
-Stanton,ARC-L1 Wide Forest Station,Nyx,People's Service Station Delta,117.57,Stanton;Nyx
+Stanton,ARC-L1 Wide Forest Station,Nyx,People's Service Station Delta,120.31,Stanton;Nyx
 Stanton,ARC-L1 Wide Forest Station,Nyx,People's Service Station Lambda,164.25,Stanton;Nyx
 Stanton,ARC-L1 Wide Forest Station,Nyx,People's Service Station Theta,146.39,Stanton;Nyx
 Stanton,ARC-L1 Wide Forest Station,Nyx,Pyro Gateway,119.29,Stanton;Pyro;Nyx
@@ -3312,11 +3312,11 @@ Stanton,ARC-L1 Wide Forest Station,Stanton,Stanton (Star),26.02,Stanton
 Stanton,ARC-L1 Wide Forest Station,Stanton,Terra Gateway,37.64,Stanton
 Stanton,ARC-L2 Lively Pathway Station,Nyx,Levski (Delamar),110.18,Stanton;Nyx
 Stanton,ARC-L2 Lively Pathway Station,Nyx,Nyx (Star),124.66,Stanton;Nyx
-Stanton,ARC-L2 Lively Pathway Station,Nyx,Nyx I,125.69,Stanton;Nyx
+Stanton,ARC-L2 Lively Pathway Station,Nyx,Nyx I,125.64,Stanton;Nyx
 Stanton,ARC-L2 Lively Pathway Station,Nyx,Nyx II,132.35,Stanton;Nyx
 Stanton,ARC-L2 Lively Pathway Station,Nyx,Nyx III,113.33,Stanton;Nyx
 Stanton,ARC-L2 Lively Pathway Station,Nyx,People's Service Station Alpha,131.21,Stanton;Nyx
-Stanton,ARC-L2 Lively Pathway Station,Nyx,People's Service Station Delta,122.86,Stanton;Nyx
+Stanton,ARC-L2 Lively Pathway Station,Nyx,People's Service Station Delta,125.61,Stanton;Nyx
 Stanton,ARC-L2 Lively Pathway Station,Nyx,People's Service Station Lambda,169.55,Stanton;Nyx
 Stanton,ARC-L2 Lively Pathway Station,Nyx,People's Service Station Theta,151.69,Stanton;Nyx
 Stanton,ARC-L2 Lively Pathway Station,Nyx,Pyro Gateway,121.14,Stanton;Pyro;Nyx
@@ -3384,11 +3384,11 @@ Stanton,ARC-L2 Lively Pathway Station,Stanton,Stanton (Star),31.81,Stanton
 Stanton,ARC-L2 Lively Pathway Station,Stanton,Terra Gateway,36.39,Stanton
 Stanton,ARC-L3 Modern Express Station,Nyx,Levski (Delamar),55.81,Stanton;Nyx
 Stanton,ARC-L3 Modern Express Station,Nyx,Nyx (Star),70.30,Stanton;Nyx
-Stanton,ARC-L3 Modern Express Station,Nyx,Nyx I,71.32,Stanton;Nyx
+Stanton,ARC-L3 Modern Express Station,Nyx,Nyx I,71.27,Stanton;Nyx
 Stanton,ARC-L3 Modern Express Station,Nyx,Nyx II,77.98,Stanton;Nyx
 Stanton,ARC-L3 Modern Express Station,Nyx,Nyx III,58.96,Stanton;Nyx
 Stanton,ARC-L3 Modern Express Station,Nyx,People's Service Station Alpha,76.85,Stanton;Nyx
-Stanton,ARC-L3 Modern Express Station,Nyx,People's Service Station Delta,68.50,Stanton;Nyx
+Stanton,ARC-L3 Modern Express Station,Nyx,People's Service Station Delta,71.24,Stanton;Nyx
 Stanton,ARC-L3 Modern Express Station,Nyx,People's Service Station Lambda,115.18,Stanton;Nyx
 Stanton,ARC-L3 Modern Express Station,Nyx,People's Service Station Theta,97.32,Stanton;Nyx
 Stanton,ARC-L3 Modern Express Station,Nyx,Pyro Gateway,87.48,Stanton;Nyx
@@ -3456,11 +3456,11 @@ Stanton,ARC-L3 Modern Express Station,Stanton,Stanton (Star),28.92,Stanton
 Stanton,ARC-L3 Modern Express Station,Stanton,Terra Gateway,78.79,Stanton
 Stanton,ARC-L4 Faint Glen Station,Nyx,Levski (Delamar),107.28,Stanton;Nyx
 Stanton,ARC-L4 Faint Glen Station,Nyx,Nyx (Star),121.77,Stanton;Nyx
-Stanton,ARC-L4 Faint Glen Station,Nyx,Nyx I,122.80,Stanton;Nyx
+Stanton,ARC-L4 Faint Glen Station,Nyx,Nyx I,122.75,Stanton;Nyx
 Stanton,ARC-L4 Faint Glen Station,Nyx,Nyx II,129.46,Stanton;Nyx
 Stanton,ARC-L4 Faint Glen Station,Nyx,Nyx III,110.44,Stanton;Nyx
 Stanton,ARC-L4 Faint Glen Station,Nyx,People's Service Station Alpha,128.32,Stanton;Nyx
-Stanton,ARC-L4 Faint Glen Station,Nyx,People's Service Station Delta,119.97,Stanton;Nyx
+Stanton,ARC-L4 Faint Glen Station,Nyx,People's Service Station Delta,122.72,Stanton;Nyx
 Stanton,ARC-L4 Faint Glen Station,Nyx,People's Service Station Lambda,166.66,Stanton;Nyx
 Stanton,ARC-L4 Faint Glen Station,Nyx,People's Service Station Theta,148.80,Stanton;Nyx
 Stanton,ARC-L4 Faint Glen Station,Nyx,Pyro Gateway,138.96,Stanton;Nyx
@@ -3528,11 +3528,11 @@ Stanton,ARC-L4 Faint Glen Station,Stanton,Stanton (Star),28.91,Stanton
 Stanton,ARC-L4 Faint Glen Station,Stanton,Terra Gateway,25.24,Stanton
 Stanton,ARC-L5 Yellow Core Station,Nyx,Levski (Delamar),88.11,Stanton;Nyx
 Stanton,ARC-L5 Yellow Core Station,Nyx,Nyx (Star),102.60,Stanton;Nyx
-Stanton,ARC-L5 Yellow Core Station,Nyx,Nyx I,103.63,Stanton;Nyx
+Stanton,ARC-L5 Yellow Core Station,Nyx,Nyx I,103.57,Stanton;Nyx
 Stanton,ARC-L5 Yellow Core Station,Nyx,Nyx II,110.29,Stanton;Nyx
 Stanton,ARC-L5 Yellow Core Station,Nyx,Nyx III,91.27,Stanton;Nyx
 Stanton,ARC-L5 Yellow Core Station,Nyx,People's Service Station Alpha,109.15,Stanton;Nyx
-Stanton,ARC-L5 Yellow Core Station,Nyx,People's Service Station Delta,100.80,Stanton;Nyx
+Stanton,ARC-L5 Yellow Core Station,Nyx,People's Service Station Delta,103.55,Stanton;Nyx
 Stanton,ARC-L5 Yellow Core Station,Nyx,People's Service Station Lambda,147.48,Stanton;Nyx
 Stanton,ARC-L5 Yellow Core Station,Nyx,People's Service Station Theta,129.63,Stanton;Nyx
 Stanton,ARC-L5 Yellow Core Station,Nyx,Pyro Gateway,116.91,Stanton;Pyro;Nyx
@@ -3600,11 +3600,11 @@ Stanton,ARC-L5 Yellow Core Station,Stanton,Stanton (Star),28.92,Stanton
 Stanton,ARC-L5 Yellow Core Station,Stanton,Terra Gateway,64.97,Stanton
 Stanton,ArcCorp,Nyx,Levski (Delamar),107.51,Stanton;Nyx
 Stanton,ArcCorp,Nyx,Nyx (Star),122.00,Stanton;Nyx
-Stanton,ArcCorp,Nyx,Nyx I,123.02,Stanton;Nyx
+Stanton,ArcCorp,Nyx,Nyx I,122.97,Stanton;Nyx
 Stanton,ArcCorp,Nyx,Nyx II,129.69,Stanton;Nyx
 Stanton,ArcCorp,Nyx,Nyx III,110.67,Stanton;Nyx
 Stanton,ArcCorp,Nyx,People's Service Station Alpha,128.55,Stanton;Nyx
-Stanton,ArcCorp,Nyx,People's Service Station Delta,120.20,Stanton;Nyx
+Stanton,ArcCorp,Nyx,People's Service Station Delta,122.94,Stanton;Nyx
 Stanton,ArcCorp,Nyx,People's Service Station Lambda,166.88,Stanton;Nyx
 Stanton,ArcCorp,Nyx,People's Service Station Theta,149.03,Stanton;Nyx
 Stanton,ArcCorp,Nyx,Pyro Gateway,119.98,Stanton;Pyro;Nyx
@@ -3672,11 +3672,11 @@ Stanton,ArcCorp,Stanton,Stanton (Star),28.91,Stanton
 Stanton,ArcCorp,Stanton,Terra Gateway,36.91,Stanton
 Stanton,CRU L2,Nyx,Levski (Delamar),65.61,Stanton;Nyx
 Stanton,CRU L2,Nyx,Nyx (Star),80.10,Stanton;Nyx
-Stanton,CRU L2,Nyx,Nyx I,81.13,Stanton;Nyx
+Stanton,CRU L2,Nyx,Nyx I,81.07,Stanton;Nyx
 Stanton,CRU L2,Nyx,Nyx II,87.79,Stanton;Nyx
 Stanton,CRU L2,Nyx,Nyx III,68.77,Stanton;Nyx
 Stanton,CRU L2,Nyx,People's Service Station Alpha,86.65,Stanton;Nyx
-Stanton,CRU L2,Nyx,People's Service Station Delta,78.30,Stanton;Nyx
+Stanton,CRU L2,Nyx,People's Service Station Delta,81.05,Stanton;Nyx
 Stanton,CRU L2,Nyx,People's Service Station Lambda,124.98,Stanton;Nyx
 Stanton,CRU L2,Nyx,People's Service Station Theta,107.13,Stanton;Nyx
 Stanton,CRU L2,Nyx,Pyro Gateway,97.29,Stanton;Nyx
@@ -3744,11 +3744,11 @@ Stanton,CRU L2,Stanton,Stanton (Star),21.06,Stanton
 Stanton,CRU L2,Stanton,Terra Gateway,72.14,Stanton
 Stanton,CRU L3,Nyx,Levski (Delamar),98.75,Stanton;Nyx
 Stanton,CRU L3,Nyx,Nyx (Star),113.24,Stanton;Nyx
-Stanton,CRU L3,Nyx,Nyx I,114.26,Stanton;Nyx
+Stanton,CRU L3,Nyx,Nyx I,114.21,Stanton;Nyx
 Stanton,CRU L3,Nyx,Nyx II,120.93,Stanton;Nyx
 Stanton,CRU L3,Nyx,Nyx III,101.91,Stanton;Nyx
 Stanton,CRU L3,Nyx,People's Service Station Alpha,119.79,Stanton;Nyx
-Stanton,CRU L3,Nyx,People's Service Station Delta,111.44,Stanton;Nyx
+Stanton,CRU L3,Nyx,People's Service Station Delta,114.18,Stanton;Nyx
 Stanton,CRU L3,Nyx,People's Service Station Lambda,158.12,Stanton;Nyx
 Stanton,CRU L3,Nyx,People's Service Station Theta,140.27,Stanton;Nyx
 Stanton,CRU L3,Nyx,Pyro Gateway,130.43,Stanton;Nyx
@@ -3816,11 +3816,11 @@ Stanton,CRU L3,Stanton,Stanton (Star),19.14,Stanton
 Stanton,CRU L3,Stanton,Terra Gateway,33.41,Stanton
 Stanton,CRU-L1 Ambitious Dream Station,Nyx,Levski (Delamar),68.37,Stanton;Nyx
 Stanton,CRU-L1 Ambitious Dream Station,Nyx,Nyx (Star),82.86,Stanton;Nyx
-Stanton,CRU-L1 Ambitious Dream Station,Nyx,Nyx I,83.88,Stanton;Nyx
+Stanton,CRU-L1 Ambitious Dream Station,Nyx,Nyx I,83.83,Stanton;Nyx
 Stanton,CRU-L1 Ambitious Dream Station,Nyx,Nyx II,90.55,Stanton;Nyx
 Stanton,CRU-L1 Ambitious Dream Station,Nyx,Nyx III,71.53,Stanton;Nyx
 Stanton,CRU-L1 Ambitious Dream Station,Nyx,People's Service Station Alpha,89.41,Stanton;Nyx
-Stanton,CRU-L1 Ambitious Dream Station,Nyx,People's Service Station Delta,81.06,Stanton;Nyx
+Stanton,CRU-L1 Ambitious Dream Station,Nyx,People's Service Station Delta,83.80,Stanton;Nyx
 Stanton,CRU-L1 Ambitious Dream Station,Nyx,People's Service Station Lambda,127.74,Stanton;Nyx
 Stanton,CRU-L1 Ambitious Dream Station,Nyx,People's Service Station Theta,109.89,Stanton;Nyx
 Stanton,CRU-L1 Ambitious Dream Station,Nyx,Pyro Gateway,100.05,Stanton;Nyx
@@ -3888,11 +3888,11 @@ Stanton,CRU-L1 Ambitious Dream Station,Stanton,Stanton (Star),17.23,Stanton
 Stanton,CRU-L1 Ambitious Dream Station,Stanton,Terra Gateway,68.38,Stanton
 Stanton,CRU-L4 Shallow Fields Station,Nyx,Levski (Delamar),84.22,Stanton;Nyx
 Stanton,CRU-L4 Shallow Fields Station,Nyx,Nyx (Star),98.71,Stanton;Nyx
-Stanton,CRU-L4 Shallow Fields Station,Nyx,Nyx I,99.73,Stanton;Nyx
+Stanton,CRU-L4 Shallow Fields Station,Nyx,Nyx I,99.68,Stanton;Nyx
 Stanton,CRU-L4 Shallow Fields Station,Nyx,Nyx II,106.40,Stanton;Nyx
 Stanton,CRU-L4 Shallow Fields Station,Nyx,Nyx III,87.37,Stanton;Nyx
 Stanton,CRU-L4 Shallow Fields Station,Nyx,People's Service Station Alpha,105.26,Stanton;Nyx
-Stanton,CRU-L4 Shallow Fields Station,Nyx,People's Service Station Delta,96.91,Stanton;Nyx
+Stanton,CRU-L4 Shallow Fields Station,Nyx,People's Service Station Delta,99.65,Stanton;Nyx
 Stanton,CRU-L4 Shallow Fields Station,Nyx,People's Service Station Lambda,143.59,Stanton;Nyx
 Stanton,CRU-L4 Shallow Fields Station,Nyx,People's Service Station Theta,125.74,Stanton;Nyx
 Stanton,CRU-L4 Shallow Fields Station,Nyx,Pyro Gateway,115.90,Stanton;Nyx
@@ -3960,11 +3960,11 @@ Stanton,CRU-L4 Shallow Fields Station,Stanton,Stanton (Star),19.14,Stanton
 Stanton,CRU-L4 Shallow Fields Station,Stanton,Terra Gateway,59.77,Stanton
 Stanton,CRU-L5 Beautiful Glen Station,Nyx,Levski (Delamar),67.53,Stanton;Nyx
 Stanton,CRU-L5 Beautiful Glen Station,Nyx,Nyx (Star),82.02,Stanton;Nyx
-Stanton,CRU-L5 Beautiful Glen Station,Nyx,Nyx I,83.04,Stanton;Nyx
+Stanton,CRU-L5 Beautiful Glen Station,Nyx,Nyx I,82.99,Stanton;Nyx
 Stanton,CRU-L5 Beautiful Glen Station,Nyx,Nyx II,89.71,Stanton;Nyx
 Stanton,CRU-L5 Beautiful Glen Station,Nyx,Nyx III,70.68,Stanton;Nyx
 Stanton,CRU-L5 Beautiful Glen Station,Nyx,People's Service Station Alpha,88.57,Stanton;Nyx
-Stanton,CRU-L5 Beautiful Glen Station,Nyx,People's Service Station Delta,80.22,Stanton;Nyx
+Stanton,CRU-L5 Beautiful Glen Station,Nyx,People's Service Station Delta,82.96,Stanton;Nyx
 Stanton,CRU-L5 Beautiful Glen Station,Nyx,People's Service Station Lambda,126.90,Stanton;Nyx
 Stanton,CRU-L5 Beautiful Glen Station,Nyx,People's Service Station Theta,109.05,Stanton;Nyx
 Stanton,CRU-L5 Beautiful Glen Station,Nyx,Pyro Gateway,99.21,Stanton;Nyx
@@ -4032,11 +4032,11 @@ Stanton,CRU-L5 Beautiful Glen Station,Stanton,Stanton (Star),19.14,Stanton
 Stanton,CRU-L5 Beautiful Glen Station,Stanton,Terra Gateway,66.25,Stanton
 Stanton,Crusader,Nyx,Levski (Delamar),66.98,Stanton;Nyx
 Stanton,Crusader,Nyx,Nyx (Star),81.47,Stanton;Nyx
-Stanton,Crusader,Nyx,Nyx I,82.49,Stanton;Nyx
+Stanton,Crusader,Nyx,Nyx I,82.44,Stanton;Nyx
 Stanton,Crusader,Nyx,Nyx II,89.16,Stanton;Nyx
 Stanton,Crusader,Nyx,Nyx III,70.13,Stanton;Nyx
 Stanton,Crusader,Nyx,People's Service Station Alpha,88.02,Stanton;Nyx
-Stanton,Crusader,Nyx,People's Service Station Delta,79.67,Stanton;Nyx
+Stanton,Crusader,Nyx,People's Service Station Delta,82.41,Stanton;Nyx
 Stanton,Crusader,Nyx,People's Service Station Lambda,126.35,Stanton;Nyx
 Stanton,Crusader,Nyx,People's Service Station Theta,108.50,Stanton;Nyx
 Stanton,Crusader,Nyx,Pyro Gateway,98.66,Stanton;Nyx
@@ -4104,11 +4104,11 @@ Stanton,Crusader,Stanton,Stanton (Star),19.14,Stanton
 Stanton,Crusader,Stanton,Terra Gateway,70.25,Stanton
 Stanton,HUR-L1 Green Glade Station,Nyx,Levski (Delamar),92.57,Stanton;Nyx
 Stanton,HUR-L1 Green Glade Station,Nyx,Nyx (Star),107.06,Stanton;Nyx
-Stanton,HUR-L1 Green Glade Station,Nyx,Nyx I,108.08,Stanton;Nyx
+Stanton,HUR-L1 Green Glade Station,Nyx,Nyx I,108.03,Stanton;Nyx
 Stanton,HUR-L1 Green Glade Station,Nyx,Nyx II,114.74,Stanton;Nyx
 Stanton,HUR-L1 Green Glade Station,Nyx,Nyx III,95.72,Stanton;Nyx
 Stanton,HUR-L1 Green Glade Station,Nyx,People's Service Station Alpha,113.61,Stanton;Nyx
-Stanton,HUR-L1 Green Glade Station,Nyx,People's Service Station Delta,105.26,Stanton;Nyx
+Stanton,HUR-L1 Green Glade Station,Nyx,People's Service Station Delta,108.00,Stanton;Nyx
 Stanton,HUR-L1 Green Glade Station,Nyx,People's Service Station Lambda,151.94,Stanton;Nyx
 Stanton,HUR-L1 Green Glade Station,Nyx,People's Service Station Theta,134.09,Stanton;Nyx
 Stanton,HUR-L1 Green Glade Station,Nyx,Pyro Gateway,124.24,Stanton;Nyx
@@ -4176,11 +4176,11 @@ Stanton,HUR-L1 Green Glade Station,Stanton,Stanton (Star),11.56,Stanton
 Stanton,HUR-L1 Green Glade Station,Stanton,Terra Gateway,40.14,Stanton
 Stanton,HUR-L2 Faithful Dream Station,Nyx,Levski (Delamar),94.94,Stanton;Nyx
 Stanton,HUR-L2 Faithful Dream Station,Nyx,Nyx (Star),109.43,Stanton;Nyx
-Stanton,HUR-L2 Faithful Dream Station,Nyx,Nyx I,110.46,Stanton;Nyx
+Stanton,HUR-L2 Faithful Dream Station,Nyx,Nyx I,110.41,Stanton;Nyx
 Stanton,HUR-L2 Faithful Dream Station,Nyx,Nyx II,117.12,Stanton;Nyx
 Stanton,HUR-L2 Faithful Dream Station,Nyx,Nyx III,98.10,Stanton;Nyx
 Stanton,HUR-L2 Faithful Dream Station,Nyx,People's Service Station Alpha,115.98,Stanton;Nyx
-Stanton,HUR-L2 Faithful Dream Station,Nyx,People's Service Station Delta,107.63,Stanton;Nyx
+Stanton,HUR-L2 Faithful Dream Station,Nyx,People's Service Station Delta,110.38,Stanton;Nyx
 Stanton,HUR-L2 Faithful Dream Station,Nyx,People's Service Station Lambda,154.32,Stanton;Nyx
 Stanton,HUR-L2 Faithful Dream Station,Nyx,People's Service Station Theta,136.46,Stanton;Nyx
 Stanton,HUR-L2 Faithful Dream Station,Nyx,Pyro Gateway,126.62,Stanton;Nyx
@@ -4248,11 +4248,11 @@ Stanton,HUR-L2 Faithful Dream Station,Stanton,Stanton (Star),14.13,Stanton
 Stanton,HUR-L2 Faithful Dream Station,Stanton,Terra Gateway,37.61,Stanton
 Stanton,HUR-L3 Thundering Express Station,Nyx,Levski (Delamar),70.84,Stanton;Nyx
 Stanton,HUR-L3 Thundering Express Station,Nyx,Nyx (Star),85.32,Stanton;Nyx
-Stanton,HUR-L3 Thundering Express Station,Nyx,Nyx I,86.35,Stanton;Nyx
+Stanton,HUR-L3 Thundering Express Station,Nyx,Nyx I,86.30,Stanton;Nyx
 Stanton,HUR-L3 Thundering Express Station,Nyx,Nyx II,93.01,Stanton;Nyx
 Stanton,HUR-L3 Thundering Express Station,Nyx,Nyx III,73.99,Stanton;Nyx
 Stanton,HUR-L3 Thundering Express Station,Nyx,People's Service Station Alpha,91.87,Stanton;Nyx
-Stanton,HUR-L3 Thundering Express Station,Nyx,People's Service Station Delta,83.52,Stanton;Nyx
+Stanton,HUR-L3 Thundering Express Station,Nyx,People's Service Station Delta,86.27,Stanton;Nyx
 Stanton,HUR-L3 Thundering Express Station,Nyx,People's Service Station Lambda,130.21,Stanton;Nyx
 Stanton,HUR-L3 Thundering Express Station,Nyx,People's Service Station Theta,112.35,Stanton;Nyx
 Stanton,HUR-L3 Thundering Express Station,Nyx,Pyro Gateway,102.51,Stanton;Nyx
@@ -4320,11 +4320,11 @@ Stanton,HUR-L3 Thundering Express Station,Stanton,Stanton (Star),12.84,Stanton
 Stanton,HUR-L3 Thundering Express Station,Stanton,Terra Gateway,64.32,Stanton
 Stanton,HUR-L4 Melodic Fields Station,Nyx,Levski (Delamar),85.17,Stanton;Nyx
 Stanton,HUR-L4 Melodic Fields Station,Nyx,Nyx (Star),99.66,Stanton;Nyx
-Stanton,HUR-L4 Melodic Fields Station,Nyx,Nyx I,100.68,Stanton;Nyx
+Stanton,HUR-L4 Melodic Fields Station,Nyx,Nyx I,100.63,Stanton;Nyx
 Stanton,HUR-L4 Melodic Fields Station,Nyx,Nyx II,107.34,Stanton;Nyx
 Stanton,HUR-L4 Melodic Fields Station,Nyx,Nyx III,88.32,Stanton;Nyx
 Stanton,HUR-L4 Melodic Fields Station,Nyx,People's Service Station Alpha,106.21,Stanton;Nyx
-Stanton,HUR-L4 Melodic Fields Station,Nyx,People's Service Station Delta,97.86,Stanton;Nyx
+Stanton,HUR-L4 Melodic Fields Station,Nyx,People's Service Station Delta,100.60,Stanton;Nyx
 Stanton,HUR-L4 Melodic Fields Station,Nyx,People's Service Station Lambda,144.54,Stanton;Nyx
 Stanton,HUR-L4 Melodic Fields Station,Nyx,People's Service Station Theta,126.69,Stanton;Nyx
 Stanton,HUR-L4 Melodic Fields Station,Nyx,Pyro Gateway,116.84,Stanton;Nyx
@@ -4392,11 +4392,11 @@ Stanton,HUR-L4 Melodic Fields Station,Stanton,Stanton (Star),12.84,Stanton
 Stanton,HUR-L4 Melodic Fields Station,Stanton,Terra Gateway,47.80,Stanton
 Stanton,HUR-L5 High Course Station,Nyx,Levski (Delamar),92.03,Stanton;Nyx
 Stanton,HUR-L5 High Course Station,Nyx,Nyx (Star),106.52,Stanton;Nyx
-Stanton,HUR-L5 High Course Station,Nyx,Nyx I,107.54,Stanton;Nyx
+Stanton,HUR-L5 High Course Station,Nyx,Nyx I,107.49,Stanton;Nyx
 Stanton,HUR-L5 High Course Station,Nyx,Nyx II,114.21,Stanton;Nyx
 Stanton,HUR-L5 High Course Station,Nyx,Nyx III,95.18,Stanton;Nyx
 Stanton,HUR-L5 High Course Station,Nyx,People's Service Station Alpha,113.07,Stanton;Nyx
-Stanton,HUR-L5 High Course Station,Nyx,People's Service Station Delta,104.72,Stanton;Nyx
+Stanton,HUR-L5 High Course Station,Nyx,People's Service Station Delta,107.46,Stanton;Nyx
 Stanton,HUR-L5 High Course Station,Nyx,People's Service Station Lambda,151.40,Stanton;Nyx
 Stanton,HUR-L5 High Course Station,Nyx,People's Service Station Theta,133.55,Stanton;Nyx
 Stanton,HUR-L5 High Course Station,Nyx,Pyro Gateway,120.76,Stanton;Pyro;Nyx
@@ -4464,11 +4464,11 @@ Stanton,HUR-L5 High Course Station,Stanton,Stanton (Star),12.85,Stanton
 Stanton,HUR-L5 High Course Station,Stanton,Terra Gateway,45.28,Stanton
 Stanton,Hurston,Nyx,Levski (Delamar),93.76,Stanton;Nyx
 Stanton,Hurston,Nyx,Nyx (Star),108.25,Stanton;Nyx
-Stanton,Hurston,Nyx,Nyx I,109.27,Stanton;Nyx
+Stanton,Hurston,Nyx,Nyx I,109.22,Stanton;Nyx
 Stanton,Hurston,Nyx,Nyx II,115.94,Stanton;Nyx
 Stanton,Hurston,Nyx,Nyx III,96.91,Stanton;Nyx
 Stanton,Hurston,Nyx,People's Service Station Alpha,114.80,Stanton;Nyx
-Stanton,Hurston,Nyx,People's Service Station Delta,106.45,Stanton;Nyx
+Stanton,Hurston,Nyx,People's Service Station Delta,109.19,Stanton;Nyx
 Stanton,Hurston,Nyx,People's Service Station Lambda,153.13,Stanton;Nyx
 Stanton,Hurston,Nyx,People's Service Station Theta,135.28,Stanton;Nyx
 Stanton,Hurston,Nyx,Pyro Gateway,125.44,Stanton;Nyx
@@ -4536,11 +4536,11 @@ Stanton,Hurston,Stanton,Stanton (Star),12.85,Stanton
 Stanton,Hurston,Stanton,Terra Gateway,38.87,Stanton
 Stanton,MIC-L1 Shallow Frontier Station,Nyx,Levski (Delamar),98.02,Stanton;Nyx
 Stanton,MIC-L1 Shallow Frontier Station,Nyx,Nyx (Star),112.50,Stanton;Nyx
-Stanton,MIC-L1 Shallow Frontier Station,Nyx,Nyx I,113.53,Stanton;Nyx
+Stanton,MIC-L1 Shallow Frontier Station,Nyx,Nyx I,113.48,Stanton;Nyx
 Stanton,MIC-L1 Shallow Frontier Station,Nyx,Nyx II,120.19,Stanton;Nyx
 Stanton,MIC-L1 Shallow Frontier Station,Nyx,Nyx III,101.17,Stanton;Nyx
 Stanton,MIC-L1 Shallow Frontier Station,Nyx,People's Service Station Alpha,119.05,Stanton;Nyx
-Stanton,MIC-L1 Shallow Frontier Station,Nyx,People's Service Station Delta,110.70,Stanton;Nyx
+Stanton,MIC-L1 Shallow Frontier Station,Nyx,People's Service Station Delta,113.45,Stanton;Nyx
 Stanton,MIC-L1 Shallow Frontier Station,Nyx,People's Service Station Lambda,157.39,Stanton;Nyx
 Stanton,MIC-L1 Shallow Frontier Station,Nyx,People's Service Station Theta,139.53,Stanton;Nyx
 Stanton,MIC-L1 Shallow Frontier Station,Nyx,Pyro Gateway,129.69,Stanton;Nyx
@@ -4608,11 +4608,11 @@ Stanton,MIC-L1 Shallow Frontier Station,Stanton,Stanton (Star),39.09,Stanton
 Stanton,MIC-L1 Shallow Frontier Station,Stanton,Terra Gateway,49.73,Stanton
 Stanton,MIC-L2 Long Forest Station,Nyx,Levski (Delamar),103.49,Stanton;Nyx
 Stanton,MIC-L2 Long Forest Station,Nyx,Nyx (Star),117.98,Stanton;Nyx
-Stanton,MIC-L2 Long Forest Station,Nyx,Nyx I,119.00,Stanton;Nyx
+Stanton,MIC-L2 Long Forest Station,Nyx,Nyx I,118.95,Stanton;Nyx
 Stanton,MIC-L2 Long Forest Station,Nyx,Nyx II,125.67,Stanton;Nyx
 Stanton,MIC-L2 Long Forest Station,Nyx,Nyx III,106.65,Stanton;Nyx
 Stanton,MIC-L2 Long Forest Station,Nyx,People's Service Station Alpha,124.53,Stanton;Nyx
-Stanton,MIC-L2 Long Forest Station,Nyx,People's Service Station Delta,116.18,Stanton;Nyx
+Stanton,MIC-L2 Long Forest Station,Nyx,People's Service Station Delta,118.93,Stanton;Nyx
 Stanton,MIC-L2 Long Forest Station,Nyx,People's Service Station Lambda,162.86,Stanton;Nyx
 Stanton,MIC-L2 Long Forest Station,Nyx,People's Service Station Theta,145.01,Stanton;Nyx
 Stanton,MIC-L2 Long Forest Station,Nyx,Pyro Gateway,135.17,Stanton;Nyx
@@ -4680,11 +4680,11 @@ Stanton,MIC-L2 Long Forest Station,Stanton,Stanton (Star),47.79,Stanton
 Stanton,MIC-L2 Long Forest Station,Stanton,Terra Gateway,53.36,Stanton
 Stanton,MIC-L3 Endless Odyssey Station,Nyx,Levski (Delamar),87.82,Stanton;Nyx
 Stanton,MIC-L3 Endless Odyssey Station,Nyx,Nyx (Star),102.31,Stanton;Nyx
-Stanton,MIC-L3 Endless Odyssey Station,Nyx,Nyx I,103.33,Stanton;Nyx
+Stanton,MIC-L3 Endless Odyssey Station,Nyx,Nyx I,103.28,Stanton;Nyx
 Stanton,MIC-L3 Endless Odyssey Station,Nyx,Nyx II,110.00,Stanton;Nyx
 Stanton,MIC-L3 Endless Odyssey Station,Nyx,Nyx III,90.97,Stanton;Nyx
 Stanton,MIC-L3 Endless Odyssey Station,Nyx,People's Service Station Alpha,108.86,Stanton;Nyx
-Stanton,MIC-L3 Endless Odyssey Station,Nyx,People's Service Station Delta,100.51,Stanton;Nyx
+Stanton,MIC-L3 Endless Odyssey Station,Nyx,People's Service Station Delta,103.25,Stanton;Nyx
 Stanton,MIC-L3 Endless Odyssey Station,Nyx,People's Service Station Lambda,147.19,Stanton;Nyx
 Stanton,MIC-L3 Endless Odyssey Station,Nyx,People's Service Station Theta,129.34,Stanton;Nyx
 Stanton,MIC-L3 Endless Odyssey Station,Nyx,Pyro Gateway,119.50,Stanton;Nyx
@@ -4752,11 +4752,11 @@ Stanton,MIC-L3 Endless Odyssey Station,Stanton,Stanton (Star),43.43,Stanton
 Stanton,MIC-L3 Endless Odyssey Station,Stanton,Terra Gateway,80.30,Stanton
 Stanton,MIC-L4 Red Crossroads Station,Nyx,Levski (Delamar),60.75,Stanton;Nyx
 Stanton,MIC-L4 Red Crossroads Station,Nyx,Nyx (Star),75.24,Stanton;Nyx
-Stanton,MIC-L4 Red Crossroads Station,Nyx,Nyx I,76.26,Stanton;Nyx
+Stanton,MIC-L4 Red Crossroads Station,Nyx,Nyx I,76.21,Stanton;Nyx
 Stanton,MIC-L4 Red Crossroads Station,Nyx,Nyx II,82.92,Stanton;Nyx
 Stanton,MIC-L4 Red Crossroads Station,Nyx,Nyx III,63.90,Stanton;Nyx
 Stanton,MIC-L4 Red Crossroads Station,Nyx,People's Service Station Alpha,81.79,Stanton;Nyx
-Stanton,MIC-L4 Red Crossroads Station,Nyx,People's Service Station Delta,73.44,Stanton;Nyx
+Stanton,MIC-L4 Red Crossroads Station,Nyx,People's Service Station Delta,76.18,Stanton;Nyx
 Stanton,MIC-L4 Red Crossroads Station,Nyx,People's Service Station Lambda,120.12,Stanton;Nyx
 Stanton,MIC-L4 Red Crossroads Station,Nyx,People's Service Station Theta,102.26,Stanton;Nyx
 Stanton,MIC-L4 Red Crossroads Station,Nyx,Pyro Gateway,92.42,Stanton;Nyx
@@ -4824,11 +4824,11 @@ Stanton,MIC-L4 Red Crossroads Station,Stanton,Stanton (Star),43.45,Stanton
 Stanton,MIC-L4 Red Crossroads Station,Stanton,Terra Gateway,84.21,Stanton
 Stanton,MIC-L5 Modern Icarus Station,Nyx,Levski (Delamar),122.85,Stanton;Nyx
 Stanton,MIC-L5 Modern Icarus Station,Nyx,Nyx (Star),137.34,Stanton;Nyx
-Stanton,MIC-L5 Modern Icarus Station,Nyx,Nyx I,138.36,Stanton;Nyx
+Stanton,MIC-L5 Modern Icarus Station,Nyx,Nyx I,138.31,Stanton;Nyx
 Stanton,MIC-L5 Modern Icarus Station,Nyx,Nyx II,145.03,Stanton;Nyx
 Stanton,MIC-L5 Modern Icarus Station,Nyx,Nyx III,126.00,Stanton;Nyx
 Stanton,MIC-L5 Modern Icarus Station,Nyx,People's Service Station Alpha,143.89,Stanton;Nyx
-Stanton,MIC-L5 Modern Icarus Station,Nyx,People's Service Station Delta,135.54,Stanton;Nyx
+Stanton,MIC-L5 Modern Icarus Station,Nyx,People's Service Station Delta,138.28,Stanton;Nyx
 Stanton,MIC-L5 Modern Icarus Station,Nyx,People's Service Station Lambda,182.22,Stanton;Nyx
 Stanton,MIC-L5 Modern Icarus Station,Nyx,People's Service Station Theta,164.37,Stanton;Nyx
 Stanton,MIC-L5 Modern Icarus Station,Nyx,Pyro Gateway,151.93,Stanton;Pyro;Nyx
@@ -4896,11 +4896,11 @@ Stanton,MIC-L5 Modern Icarus Station,Stanton,Stanton (Star),43.45,Stanton
 Stanton,MIC-L5 Modern Icarus Station,Stanton,Terra Gateway,9.85,Stanton
 Stanton,MicroTech,Nyx,Levski (Delamar),100.69,Stanton;Nyx
 Stanton,MicroTech,Nyx,Nyx (Star),115.18,Stanton;Nyx
-Stanton,MicroTech,Nyx,Nyx I,116.20,Stanton;Nyx
+Stanton,MicroTech,Nyx,Nyx I,116.15,Stanton;Nyx
 Stanton,MicroTech,Nyx,Nyx II,122.86,Stanton;Nyx
 Stanton,MicroTech,Nyx,Nyx III,103.84,Stanton;Nyx
 Stanton,MicroTech,Nyx,People's Service Station Alpha,121.73,Stanton;Nyx
-Stanton,MicroTech,Nyx,People's Service Station Delta,113.38,Stanton;Nyx
+Stanton,MicroTech,Nyx,People's Service Station Delta,116.12,Stanton;Nyx
 Stanton,MicroTech,Nyx,People's Service Station Lambda,160.06,Stanton;Nyx
 Stanton,MicroTech,Nyx,People's Service Station Theta,142.21,Stanton;Nyx
 Stanton,MicroTech,Nyx,Pyro Gateway,132.36,Stanton;Nyx
@@ -4968,11 +4968,11 @@ Stanton,MicroTech,Stanton,Stanton (Star),43.44,Stanton
 Stanton,MicroTech,Stanton,Terra Gateway,51.39,Stanton
 Stanton,Nyx Gateway,Nyx,Levski (Delamar),12.50,Stanton;Nyx
 Stanton,Nyx Gateway,Nyx,Nyx (Star),26.99,Stanton;Nyx
-Stanton,Nyx Gateway,Nyx,Nyx I,28.01,Stanton;Nyx
+Stanton,Nyx Gateway,Nyx,Nyx I,27.96,Stanton;Nyx
 Stanton,Nyx Gateway,Nyx,Nyx II,34.68,Stanton;Nyx
 Stanton,Nyx Gateway,Nyx,Nyx III,15.65,Stanton;Nyx
 Stanton,Nyx Gateway,Nyx,People's Service Station Alpha,33.54,Stanton;Nyx
-Stanton,Nyx Gateway,Nyx,People's Service Station Delta,25.19,Stanton;Nyx
+Stanton,Nyx Gateway,Nyx,People's Service Station Delta,27.93,Stanton;Nyx
 Stanton,Nyx Gateway,Nyx,People's Service Station Lambda,71.87,Stanton;Nyx
 Stanton,Nyx Gateway,Nyx,People's Service Station Theta,54.02,Stanton;Nyx
 Stanton,Nyx Gateway,Nyx,Pyro Gateway,44.18,Stanton;Nyx
@@ -5040,11 +5040,11 @@ Stanton,Nyx Gateway,Stanton,Stanton (Star),69.55,Stanton
 Stanton,Nyx Gateway,Stanton,Terra Gateway,119.52,Stanton
 Stanton,Pyro Gateway,Nyx,Levski (Delamar),98.94,Stanton;Nyx
 Stanton,Pyro Gateway,Nyx,Nyx (Star),113.43,Stanton;Nyx
-Stanton,Pyro Gateway,Nyx,Nyx I,114.45,Stanton;Nyx
+Stanton,Pyro Gateway,Nyx,Nyx I,114.40,Stanton;Nyx
 Stanton,Pyro Gateway,Nyx,Nyx II,117.20,Stanton;Pyro;Nyx
 Stanton,Pyro Gateway,Nyx,Nyx III,102.09,Stanton;Nyx
 Stanton,Pyro Gateway,Nyx,People's Service Station Alpha,119.98,Stanton;Nyx
-Stanton,Pyro Gateway,Nyx,People's Service Station Delta,111.63,Stanton;Nyx
+Stanton,Pyro Gateway,Nyx,People's Service Station Delta,114.37,Stanton;Nyx
 Stanton,Pyro Gateway,Nyx,People's Service Station Lambda,158.31,Stanton;Nyx
 Stanton,Pyro Gateway,Nyx,People's Service Station Theta,140.46,Stanton;Nyx
 Stanton,Pyro Gateway,Nyx,Pyro Gateway,103.42,Stanton;Pyro;Nyx
@@ -5112,11 +5112,11 @@ Stanton,Pyro Gateway,Stanton,Stanton (Star),28.30,Stanton
 Stanton,Pyro Gateway,Stanton,Terra Gateway,52.95,Stanton
 Stanton,Stanton (Star),Nyx,Levski (Delamar),82.05,Stanton;Nyx
 Stanton,Stanton (Star),Nyx,Nyx (Star),96.54,Stanton;Nyx
-Stanton,Stanton (Star),Nyx,Nyx I,97.56,Stanton;Nyx
+Stanton,Stanton (Star),Nyx,Nyx I,97.51,Stanton;Nyx
 Stanton,Stanton (Star),Nyx,Nyx II,104.23,Stanton;Nyx
 Stanton,Stanton (Star),Nyx,Nyx III,85.20,Stanton;Nyx
 Stanton,Stanton (Star),Nyx,People's Service Station Alpha,103.09,Stanton;Nyx
-Stanton,Stanton (Star),Nyx,People's Service Station Delta,94.74,Stanton;Nyx
+Stanton,Stanton (Star),Nyx,People's Service Station Delta,97.48,Stanton;Nyx
 Stanton,Stanton (Star),Nyx,People's Service Station Lambda,141.42,Stanton;Nyx
 Stanton,Stanton (Star),Nyx,People's Service Station Theta,123.57,Stanton;Nyx
 Stanton,Stanton (Star),Nyx,Pyro Gateway,113.73,Stanton;Nyx
@@ -5184,11 +5184,11 @@ Stanton,Stanton (Star),Stanton,Pyro Gateway,28.30,Stanton
 Stanton,Stanton (Star),Stanton,Terra Gateway,51.57,Stanton
 Stanton,Terra Gateway,Nyx,Levski (Delamar),132.02,Stanton;Nyx
 Stanton,Terra Gateway,Nyx,Nyx (Star),146.51,Stanton;Nyx
-Stanton,Terra Gateway,Nyx,Nyx I,147.54,Stanton;Nyx
+Stanton,Terra Gateway,Nyx,Nyx I,147.49,Stanton;Nyx
 Stanton,Terra Gateway,Nyx,Nyx II,154.20,Stanton;Nyx
 Stanton,Terra Gateway,Nyx,Nyx III,135.18,Stanton;Nyx
 Stanton,Terra Gateway,Nyx,People's Service Station Alpha,153.06,Stanton;Nyx
-Stanton,Terra Gateway,Nyx,People's Service Station Delta,144.71,Stanton;Nyx
+Stanton,Terra Gateway,Nyx,People's Service Station Delta,147.46,Stanton;Nyx
 Stanton,Terra Gateway,Nyx,People's Service Station Lambda,191.40,Stanton;Nyx
 Stanton,Terra Gateway,Nyx,People's Service Station Theta,173.54,Stanton;Nyx
 Stanton,Terra Gateway,Nyx,Pyro Gateway,156.37,Stanton;Pyro;Nyx
