@@ -3,9 +3,9 @@
 ROUTE GENERATOR Between Primary Locations in Star Citizen
 ********************************************************************************
 Author:   AeroYuki
-Version:  1.1
-SC Patch: Alpha 4.7.2
-Updated:  04/25/2026
+Version:  1.2
+SC Patch: Alpha 5.0
+Updated:  12/26/2026
 
 Description:
     Automatically computes and outputs total travel distances between two 
@@ -105,6 +105,10 @@ Version Log:
         Fixed a text-input bug that previously allowed users to input location
         and system names containing commas and/or semicolons, which are used 
         exclusively as list deliminators throughout this program.
+
+    1.2 - 12/26/2026
+        Added the ability to display all optimized routes from a single location
+        without displaying the entire optimized routes list.
 
 --------------------------------------------------------------------------------
 
@@ -944,7 +948,7 @@ def view_optimized_routes(routes_list):
             print(f'{route_iterator:5d}. '
                   f'({sys_1_name+') '+loc_1_name:43}  to  '
                   f'({sys_2_name+') '+loc_2_name+':':44}  '
-                  f'{total_dist:>7} Gm    [',end='')
+                  f'{total_dist:>7} Gm    ',end='')
             
             # print system sequence
             sys_count = 0
@@ -955,9 +959,9 @@ def view_optimized_routes(routes_list):
 
                 # termination print logic
                 if total_sys_count == 1:
-                    print(' only]')
+                    print(' only')
                 elif sys_count == total_sys_count:
-                    print(']')
+                    print('')
                 else:
                     print(' -> ',end='')
 
@@ -1026,18 +1030,64 @@ def optimize_routes(locations_list):
 def view_routes(locations_list, routes_list):
     print('\nSelect an option:')
     print('    1. Display detailed routes between a pair of locations.')
-    print('    2. Display optimized routes for all location pairs.')
-    print('    3. Return to Main Menu.')
+    print('    2. Display optimized routes from a single location.')
+    print('    3. Display optimized routes for all location pairs.')
+    print('    4. Return to Main Menu.')
     
     # user input and validation
     while True:
         user_input = input(' >> ')
         match user_input:
-            case '3':   # return to main menu
+            case '4':   # return to main menu
                 break
-            case '2':   # display optimized routes
+            case '3':   # display all optimized routes
                 view_optimized_routes(routes_list)
                 break
+            case '2':   # display optimized routes from one location
+                systems = get_star_systems(locations_list)
+                print(f'\nSelect the star system.')
+                view_star_systems(systems)
+                
+                # select system
+                sys_name = '0'  # invalidate unique choice option
+                while sys_name == '0':
+                    sys_name = choose_from_list(systems)
+                    if sys_name == '0':
+                        print('Invalid entry. Enter the numeric value '
+                            'associated with your selection.')
+                
+                # create a sub-list of locations from the chosen star system
+                ss_locations = []
+                for location in locations_list:
+                    sys_check = location.split(',')[0].strip()
+                    if sys_name == sys_check:
+                        ss_locations.append(location)
+                
+                view_locations(ss_locations)
+                print('\nSelect one of the above locations.')
+                
+                # select location
+                selected_loc = '0'  # invalidate unique choice option
+                while selected_loc == '0':
+                    selected_loc = choose_from_list(ss_locations)
+                    if selected_loc == '0':
+                        print('Invalid entry. Enter the numeric value '
+                                'associated with your selection.')
+
+                # create a sub-list of routes from the chosen location
+                routes_from_location = []
+                for route in routes_list:
+                    route_params = route.split(',')
+                    sys_1_name = route_params[0].strip()  # starting star system
+                    loc_1_name = route_params[1].strip()  # starting location
+
+                    if sys_1_name == sys_name:
+                        if loc_1_name == selected_loc.split(',')[1].strip():
+                            routes_from_location.append(route)
+
+                view_optimized_routes(routes_from_location)
+                break
+
             case '1':   # route between a location pair
                 if len(locations_list) < 2:
                     print('\nAdd more locations to view routes.')
